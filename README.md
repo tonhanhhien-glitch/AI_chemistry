@@ -2,6 +2,8 @@
 
 VSEPR-AI is a bilingual chemistry teaching application that connects formula parsing, validated molecular identity, Lewis electron accounting, VSEPR classification, and educational 3D visualization. Deterministic rules and reviewed records are authoritative; an LLM may explain the finished fact bundle but cannot decide identity, bonds, formal charge, Lewis structure, AXnEm, geometry, or angles.
 
+The OpenAI fallback defaults to GPT-4o-mini (`OPENAI_MODEL=gpt-4o-mini`). See the [evaluation materials and Table 5 results](eval/README.md).
+
 ## Authoritative applications
 
 `backend/app` is the only FastAPI application. `frontend/` is the React + TypeScript + Vite application. No parallel API or replacement backend is used.
