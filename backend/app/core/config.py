@@ -7,25 +7,18 @@ from pydantic_settings import BaseSettings, SettingsConfigDict
 class Settings(BaseSettings):
     model_config = SettingsConfigDict(env_file=".env", extra="ignore")
 
-    # Claude is the primary narrator; OpenRouter and OpenAI are only tried after
-    # it fails. Effort stays low because the model restates fixed facts rather
-    # than reasoning about them, which keeps latency inside the timeout budget.
-    ANTHROPIC_API_KEY: str = ""
-    ANTHROPIC_MODEL: str = "claude-haiku-5-5"
-    ANTHROPIC_EFFORT: str = "low"
-    ANTHROPIC_TIMEOUT_SECONDS: float = 20.0
+    # OpenRouter is tried first, then OpenAI. Each is off until its ENABLE_* flag
+    # is true and its key is set.
     OPENROUTER_API_KEY: str = ""
-    OPENROUTER_MODEL: str = "google/gemma-4-31b-it:free"
+    OPENROUTER_MODEL: str = "google/gemma-4-31b-it"
     OPENROUTER_BASE_URL: str = "https://openrouter.ai/api/v1"
     OPENROUTER_SITE_URL: str = ""
     OPENROUTER_APP_NAME: str = "QNU VSEPR Learning WebApp"
-    # Free-tier models have far less predictable latency than PubChem, so the LLM
-    # gets its own budget. generate_explanation() may retry once after a failed
-    # validation pass, so the worst case is roughly twice this value -- keep it
-    # under half the frontend's /explain timeout.
+    # The LLM gets its own budget. generate_explanation() may retry once after a
+    # failed validation pass, so the worst case is roughly twice this value --
+    # keep it under half the frontend's /explain timeout.
     OPENROUTER_TIMEOUT_SECONDS: float = 20.0
-    # OpenAI is the fallback narrator: it is tried only after OpenRouter fails,
-    # so a paid key is spent only when the free tier is down or rate limited.
+    # OpenAI runs after OpenRouter, or alone when the others are disabled.
     OPENAI_API_KEY: str = ""
     OPENAI_MODEL: str = "gpt-4o-mini"
     OPENAI_BASE_URL: str = "https://api.openai.com/v1"
@@ -52,7 +45,6 @@ class Settings(BaseSettings):
     ENABLE_RDKIT: bool = False
     ENABLE_NIST_CCCBDB: bool = False
     ENABLE_PUBCHEM_PROPERTIES: bool = False
-    ENABLE_ANTHROPIC: bool = False
     ENABLE_OPENROUTER: bool = False
     ENABLE_OPENAI: bool = False
     MAX_INPUT_LENGTH: int = 80
