@@ -1,0 +1,51 @@
+formula,expected_ax,expected_geo
+CO2,AX2,linear
+BeF2,AX2,linear
+CS2,AX2,linear
+BeCl2,AX2,linear
+HCN,AX2,linear
+NOF,AX2E,bent
+SO2,AX2E,bent
+O3,AX2E,bent
+ClO2-,AX2E2,bent
+H2O,AX2E2,bent
+H2S,AX2E2,bent
+NH2-,AX2E2,bent
+XeF2,AX2E3,linear
+I3-,AX2E3,linear
+ICl2-,AX2E3,linear
+BCl3,AX3,trigonal planar
+COCl2,AX3,trigonal planar
+BF3,AX3,trigonal planar
+SO3,AX3,trigonal planar
+AlCl3,AX3,trigonal planar
+NH3,AX3E,trigonal pyramidal
+NF3,AX3E,trigonal pyramidal
+PCl3,AX3E,trigonal pyramidal
+H3O+,AX3E,trigonal pyramidal
+SO3^2-,AX3E,trigonal pyramidal
+PF3,AX3E,trigonal pyramidal
+ClF3,AX3E2,T-shaped
+IF3,AX3E2,T-shaped
+BrF3,AX3E2,T-shaped
+CH4,AX4,tetrahedral
+SiCl4,AX4,tetrahedral
+XeO4,AX4,tetrahedral
+PO4^3-,AX4,tetrahedral
+SiF4,AX4,tetrahedral
+NH4+,AX4,tetrahedral
+BH4-,AX4,tetrahedral
+CCl4,AX4,tetrahedral
+ClO4-,AX4,tetrahedral
+SF4,AX4E,seesaw
+IF4+,AX4E,seesaw
+XeO2F2,AX4E,seesaw
+BrF4-,AX4E2,square planar
+XeF4,AX4E2,square planar
+PCl5,AX5,trigonal bipyramidal
+IF5,AX5E,square pyramidal
+XeOF4,AX5E,square pyramidal
+BrF5,AX5E,square pyramidal
+SF6,AX6,octahedral
+SiF6^2-,AX6,octahedral
+AlF6^3-,AX6,octahedral

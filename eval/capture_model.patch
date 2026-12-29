@@ -1,0 +1,23 @@
+--- a/backend/app/services/llm_client.py
++++ b/backend/app/services/llm_client.py
+@@ -58,0 +59 @@
++    returned_model: str | None
+@@ -125 +126 @@
+-def _complete_anthropic(provider: _Provider, system: str, messages: list[dict[str, str]], max_tokens: int) -> str:
++def _complete_anthropic(provider: _Provider, system: str, messages: list[dict[str, str]], max_tokens: int) -> tuple[str, str | None]:
+@@ -160,4 +161,4 @@
+-    return text.strip()
+-
+-
+-def _complete_one(provider: _Provider, system: str, messages: list[dict[str, str]], temperature: float, max_tokens: int) -> str:
++    return text.strip(), response.model
++
++
++def _complete_one(provider: _Provider, system: str, messages: list[dict[str, str]], temperature: float, max_tokens: int) -> tuple[str, str | None]:
+@@ -213 +214 @@
+-    return text.strip()
++    return text.strip(), body.get("model")
+@@ -229 +230,2 @@
+-            return LLMCompletion(_complete_one(provider, system, messages, temperature, max_tokens), provider.name)
++            text, model = _complete_one(provider, system, messages, temperature, max_tokens)
++            return LLMCompletion(text, provider.name, model)

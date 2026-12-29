@@ -1,0 +1,3740 @@
+{
+ "supported": [
+  {
+   "formula": "BeCl2",
+   "expected_ax": "AX2",
+   "expected_geo": "linear",
+   "status": 200,
+   "ax": "AX2",
+   "geo": "linear",
+   "egeo": "linear",
+   "source": "deterministic",
+   "ve": 16,
+   "electron_ok": true,
+   "fc_ok": true,
+   "resonance": 1,
+   "flags": {
+    "electron_deficient": true,
+    "expanded_octet": false,
+    "odd_electron": false
+   },
+   "s3d": "idealized_vsepr",
+   "evidence": "ideal_vsepr",
+   "angles": [
+    [
+     "180.0°",
+     1,
+     180.0,
+     null
+    ]
+   ],
+   "preferred": [
+    "180°"
+   ],
+   "pref_type": [
+    "ideal_vsepr"
+   ],
+   "vsepr_pred": "180°",
+   "max_angle_dev": 0.0,
+   "max_len_dev": 0.0,
+   "lone_pair_domains_3d": 0,
+   "correct": true,
+   "lobes_ok": true,
+   "class_ok": true,
+   "table_ok": true
+  },
+  {
+   "formula": "BeF2",
+   "expected_ax": "AX2",
+   "expected_geo": "linear",
+   "status": 200,
+   "ax": "AX2",
+   "geo": "linear",
+   "egeo": "linear",
+   "source": "deterministic",
+   "ve": 16,
+   "electron_ok": true,
+   "fc_ok": true,
+   "resonance": 1,
+   "flags": {
+    "electron_deficient": true,
+    "expanded_octet": false,
+    "odd_electron": false
+   },
+   "s3d": "idealized_vsepr",
+   "evidence": "ideal_vsepr",
+   "angles": [
+    [
+     "180.0°",
+     1,
+     180.0,
+     null
+    ]
+   ],
+   "preferred": [
+    "180°"
+   ],
+   "pref_type": [
+    "ideal_vsepr"
+   ],
+   "vsepr_pred": "180°",
+   "max_angle_dev": 0.0,
+   "max_len_dev": 0.0,
+   "lone_pair_domains_3d": 0,
+   "correct": true,
+   "lobes_ok": true,
+   "class_ok": true,
+   "table_ok": true
+  },
+  {
+   "formula": "CO2",
+   "expected_ax": "AX2",
+   "expected_geo": "linear",
+   "status": 200,
+   "ax": "AX2",
+   "geo": "linear",
+   "egeo": "linear",
+   "source": "curated",
+   "ve": 16,
+   "electron_ok": true,
+   "fc_ok": true,
+   "resonance": 1,
+   "flags": {
+    "electron_deficient": false,
+    "expanded_octet": false,
+    "odd_electron": false
+   },
+   "s3d": "experimental_geometry",
+   "evidence": "experimental",
+   "angles": [
+    [
+     "180.00°",
+     1,
+     180.0,
+     180.0
+    ]
+   ],
+   "preferred": [
+    "180.00°"
+   ],
+   "pref_type": [
+    "experimental"
+   ],
+   "vsepr_pred": "180°",
+   "max_angle_dev": 0.0,
+   "max_len_dev": 9.999999999998899e-05,
+   "lone_pair_domains_3d": 0,
+   "correct": true,
+   "lobes_ok": true,
+   "class_ok": true,
+   "table_ok": true
+  },
+  {
+   "formula": "CS2",
+   "expected_ax": "AX2",
+   "expected_geo": "linear",
+   "status": 200,
+   "ax": "AX2",
+   "geo": "linear",
+   "egeo": "linear",
+   "source": "deterministic",
+   "ve": 16,
+   "electron_ok": true,
+   "fc_ok": true,
+   "resonance": 1,
+   "flags": {
+    "electron_deficient": false,
+    "expanded_octet": false,
+    "odd_electron": false
+   },
+   "s3d": "idealized_vsepr",
+   "evidence": "ideal_vsepr",
+   "angles": [
+    [
+     "180.0°",
+     1,
+     180.0,
+     null
+    ]
+   ],
+   "preferred": [
+    "180°"
+   ],
+   "pref_type": [
+    "ideal_vsepr"
+   ],
+   "vsepr_pred": "180°",
+   "max_angle_dev": 0.0,
+   "max_len_dev": 0.0,
+   "lone_pair_domains_3d": 0,
+   "correct": true,
+   "lobes_ok": true,
+   "class_ok": true,
+   "table_ok": true
+  },
+  {
+   "formula": "HCN",
+   "expected_ax": "AX2",
+   "expected_geo": "linear",
+   "status": 200,
+   "ax": "AX2",
+   "geo": "linear",
+   "egeo": "linear",
+   "source": "deterministic",
+   "ve": 10,
+   "electron_ok": true,
+   "fc_ok": true,
+   "resonance": 1,
+   "flags": {
+    "electron_deficient": false,
+    "expanded_octet": false,
+    "odd_electron": false
+   },
+   "s3d": "idealized_vsepr",
+   "evidence": "ideal_vsepr",
+   "angles": [
+    [
+     "180.0°",
+     1,
+     180.0,
+     null
+    ]
+   ],
+   "preferred": [
+    "180°"
+   ],
+   "pref_type": [
+    "ideal_vsepr"
+   ],
+   "vsepr_pred": "180°",
+   "max_angle_dev": 0.0,
+   "max_len_dev": 0.0,
+   "lone_pair_domains_3d": 0,
+   "correct": true,
+   "lobes_ok": true,
+   "class_ok": true,
+   "table_ok": true
+  },
+  {
+   "formula": "NO2+",
+   "expected_ax": "AX2",
+   "expected_geo": "linear",
+   "status": 200,
+   "ax": "AX2",
+   "geo": "linear",
+   "egeo": "linear",
+   "source": "deterministic",
+   "ve": 16,
+   "electron_ok": true,
+   "fc_ok": true,
+   "resonance": 1,
+   "flags": {
+    "electron_deficient": false,
+    "expanded_octet": false,
+    "odd_electron": false
+   },
+   "s3d": "idealized_vsepr",
+   "evidence": "ideal_vsepr",
+   "angles": [
+    [
+     "180.0°",
+     1,
+     180.0,
+     null
+    ]
+   ],
+   "preferred": [
+    "180°"
+   ],
+   "pref_type": [
+    "ideal_vsepr"
+   ],
+   "vsepr_pred": "180°",
+   "max_angle_dev": 0.0,
+   "max_len_dev": 0.0,
+   "lone_pair_domains_3d": 0,
+   "correct": true,
+   "lobes_ok": true,
+   "class_ok": true,
+   "table_ok": true
+  },
+  {
+   "formula": "N3-",
+   "expected_ax": "AX2",
+   "expected_geo": "linear",
+   "status": 200,
+   "ax": "AX2",
+   "geo": "linear",
+   "egeo": "linear",
+   "source": "deterministic",
+   "ve": 16,
+   "electron_ok": true,
+   "fc_ok": true,
+   "resonance": 1,
+   "flags": {
+    "electron_deficient": false,
+    "expanded_octet": false,
+    "odd_electron": false
+   },
+   "s3d": "idealized_vsepr",
+   "evidence": "ideal_vsepr",
+   "angles": [
+    [
+     "180.0°",
+     1,
+     180.0,
+     null
+    ]
+   ],
+   "preferred": [
+    "180°"
+   ],
+   "pref_type": [
+    "ideal_vsepr"
+   ],
+   "vsepr_pred": "180°",
+   "max_angle_dev": 0.0,
+   "max_len_dev": 0.0,
+   "lone_pair_domains_3d": 0,
+   "correct": true,
+   "lobes_ok": true,
+   "class_ok": true,
+   "table_ok": true
+  },
+  {
+   "formula": "BF3",
+   "expected_ax": "AX3",
+   "expected_geo": "trigonal planar",
+   "status": 200,
+   "ax": "AX3",
+   "geo": "trigonal planar",
+   "egeo": "trigonal planar",
+   "source": "curated",
+   "ve": 24,
+   "electron_ok": true,
+   "fc_ok": true,
+   "resonance": 1,
+   "flags": {
+    "electron_deficient": true,
+    "expanded_octet": false,
+    "odd_electron": false
+   },
+   "s3d": "experimental_geometry",
+   "evidence": "experimental",
+   "angles": [
+    [
+     "120.00°",
+     3,
+     120.0,
+     120.0
+    ]
+   ],
+   "preferred": [
+    "120.00°"
+   ],
+   "pref_type": [
+    "experimental"
+   ],
+   "vsepr_pred": "120°",
+   "max_angle_dev": 5.684341886080802e-14,
+   "max_len_dev": 4.440892098500626e-16,
+   "lone_pair_domains_3d": 0,
+   "correct": true,
+   "lobes_ok": true,
+   "class_ok": true,
+   "table_ok": true
+  },
+  {
+   "formula": "BCl3",
+   "expected_ax": "AX3",
+   "expected_geo": "trigonal planar",
+   "status": 200,
+   "ax": "AX3",
+   "geo": "trigonal planar",
+   "egeo": "trigonal planar",
+   "source": "deterministic",
+   "ve": 24,
+   "electron_ok": true,
+   "fc_ok": true,
+   "resonance": 1,
+   "flags": {
+    "electron_deficient": true,
+    "expanded_octet": false,
+    "odd_electron": false
+   },
+   "s3d": "idealized_vsepr",
+   "evidence": "ideal_vsepr",
+   "angles": [
+    [
+     "120.0°",
+     3,
+     119.999,
+     null
+    ]
+   ],
+   "preferred": [
+    "120°"
+   ],
+   "pref_type": [
+    "ideal_vsepr"
+   ],
+   "vsepr_pred": "120°",
+   "max_angle_dev": 0.0,
+   "max_len_dev": 0.0,
+   "lone_pair_domains_3d": 0,
+   "correct": true,
+   "lobes_ok": true,
+   "class_ok": true,
+   "table_ok": true
+  },
+  {
+   "formula": "BH3",
+   "expected_ax": "AX3",
+   "expected_geo": "trigonal planar",
+   "status": 200,
+   "ax": "AX3",
+   "geo": "trigonal planar",
+   "egeo": "trigonal planar",
+   "source": "deterministic",
+   "ve": 6,
+   "electron_ok": true,
+   "fc_ok": true,
+   "resonance": 1,
+   "flags": {
+    "electron_deficient": true,
+    "expanded_octet": false,
+    "odd_electron": false
+   },
+   "s3d": "idealized_vsepr",
+   "evidence": "ideal_vsepr",
+   "angles": [
+    [
+     "120.0°",
+     3,
+     119.999,
+     null
+    ]
+   ],
+   "preferred": [
+    "120°"
+   ],
+   "pref_type": [
+    "ideal_vsepr"
+   ],
+   "vsepr_pred": "120°",
+   "max_angle_dev": 0.0,
+   "max_len_dev": 0.0,
+   "lone_pair_domains_3d": 0,
+   "correct": true,
+   "lobes_ok": true,
+   "class_ok": true,
+   "table_ok": true
+  },
+  {
+   "formula": "AlCl3",
+   "expected_ax": "AX3",
+   "expected_geo": "trigonal planar",
+   "status": 200,
+   "ax": "AX3",
+   "geo": "trigonal planar",
+   "egeo": "trigonal planar",
+   "source": "deterministic",
+   "ve": 24,
+   "electron_ok": true,
+   "fc_ok": true,
+   "resonance": 1,
+   "flags": {
+    "electron_deficient": true,
+    "expanded_octet": false,
+    "odd_electron": false
+   },
+   "s3d": "idealized_vsepr",
+   "evidence": "ideal_vsepr",
+   "angles": [
+    [
+     "120.0°",
+     3,
+     119.999,
+     null
+    ]
+   ],
+   "preferred": [
+    "120°"
+   ],
+   "pref_type": [
+    "ideal_vsepr"
+   ],
+   "vsepr_pred": "120°",
+   "max_angle_dev": 0.0,
+   "max_len_dev": 0.0,
+   "lone_pair_domains_3d": 0,
+   "correct": true,
+   "lobes_ok": true,
+   "class_ok": true,
+   "table_ok": true
+  },
+  {
+   "formula": "SO3",
+   "expected_ax": "AX3",
+   "expected_geo": "trigonal planar",
+   "status": 200,
+   "ax": "AX3",
+   "geo": "trigonal planar",
+   "egeo": "trigonal planar",
+   "source": "deterministic",
+   "ve": 24,
+   "electron_ok": true,
+   "fc_ok": true,
+   "resonance": 1,
+   "flags": {
+    "electron_deficient": false,
+    "expanded_octet": true,
+    "odd_electron": false
+   },
+   "s3d": "idealized_vsepr",
+   "evidence": "ideal_vsepr",
+   "angles": [
+    [
+     "120.0°",
+     3,
+     119.999,
+     null
+    ]
+   ],
+   "preferred": [
+    "120°"
+   ],
+   "pref_type": [
+    "ideal_vsepr"
+   ],
+   "vsepr_pred": "120°",
+   "max_angle_dev": 0.0,
+   "max_len_dev": 0.0,
+   "lone_pair_domains_3d": 0,
+   "correct": true,
+   "lobes_ok": true,
+   "class_ok": true,
+   "table_ok": true
+  },
+  {
+   "formula": "NO3-",
+   "expected_ax": "AX3",
+   "expected_geo": "trigonal planar",
+   "status": 200,
+   "ax": "AX3",
+   "geo": "trigonal planar",
+   "egeo": "trigonal planar",
+   "source": "curated",
+   "ve": 24,
+   "electron_ok": true,
+   "fc_ok": true,
+   "resonance": 3,
+   "flags": {
+    "electron_deficient": false,
+    "expanded_octet": false,
+    "odd_electron": false
+   },
+   "s3d": "idealized_vsepr",
+   "evidence": "ideal_vsepr",
+   "angles": [
+    [
+     "120.0°",
+     3,
+     119.999,
+     null
+    ]
+   ],
+   "preferred": [
+    "120°"
+   ],
+   "pref_type": [
+    "ideal_vsepr"
+   ],
+   "vsepr_pred": "120°",
+   "max_angle_dev": 0.0,
+   "max_len_dev": 0.0,
+   "lone_pair_domains_3d": 0,
+   "correct": true,
+   "lobes_ok": true,
+   "class_ok": true,
+   "table_ok": true
+  },
+  {
+   "formula": "CO3^2-",
+   "expected_ax": "AX3",
+   "expected_geo": "trigonal planar",
+   "status": 200,
+   "ax": "AX3",
+   "geo": "trigonal planar",
+   "egeo": "trigonal planar",
+   "source": "curated",
+   "ve": 24,
+   "electron_ok": true,
+   "fc_ok": true,
+   "resonance": 3,
+   "flags": {
+    "electron_deficient": false,
+    "expanded_octet": false,
+    "odd_electron": false
+   },
+   "s3d": "idealized_vsepr",
+   "evidence": "ideal_vsepr",
+   "angles": [
+    [
+     "120.0°",
+     3,
+     119.999,
+     null
+    ]
+   ],
+   "preferred": [
+    "120°"
+   ],
+   "pref_type": [
+    "ideal_vsepr"
+   ],
+   "vsepr_pred": "120°",
+   "max_angle_dev": 0.0,
+   "max_len_dev": 0.0,
+   "lone_pair_domains_3d": 0,
+   "correct": true,
+   "lobes_ok": true,
+   "class_ok": true,
+   "table_ok": true
+  },
+  {
+   "formula": "COCl2",
+   "expected_ax": "AX3",
+   "expected_geo": "trigonal planar",
+   "status": 200,
+   "ax": "AX3",
+   "geo": "trigonal planar",
+   "egeo": "trigonal planar",
+   "source": "deterministic",
+   "ve": 24,
+   "electron_ok": true,
+   "fc_ok": true,
+   "resonance": 1,
+   "flags": {
+    "electron_deficient": false,
+    "expanded_octet": false,
+    "odd_electron": false
+   },
+   "s3d": "idealized_vsepr",
+   "evidence": "ideal_vsepr",
+   "angles": [
+    [
+     "120.0°",
+     3,
+     119.999,
+     null
+    ]
+   ],
+   "preferred": [
+    "120°"
+   ],
+   "pref_type": [
+    "ideal_vsepr"
+   ],
+   "vsepr_pred": "120°",
+   "max_angle_dev": 0.0,
+   "max_len_dev": 0.0,
+   "lone_pair_domains_3d": 0,
+   "correct": true,
+   "lobes_ok": true,
+   "class_ok": true,
+   "table_ok": true
+  },
+  {
+   "formula": "SO2",
+   "expected_ax": "AX2E",
+   "expected_geo": "bent",
+   "status": 200,
+   "ax": "AX2E",
+   "geo": "bent",
+   "egeo": "trigonal planar",
+   "source": "curated",
+   "ve": 18,
+   "electron_ok": true,
+   "fc_ok": true,
+   "resonance": 2,
+   "flags": {
+    "electron_deficient": false,
+    "expanded_octet": true,
+    "odd_electron": false
+   },
+   "s3d": "experimental_geometry",
+   "evidence": "experimental",
+   "angles": [
+    [
+     "119.50°",
+     1,
+     119.497,
+     119.5
+    ]
+   ],
+   "preferred": [
+    "119.50°"
+   ],
+   "pref_type": [
+    "experimental"
+   ],
+   "vsepr_pred": "<120°",
+   "max_angle_dev": 0.0030829827041998215,
+   "max_len_dev": 0.00012382844501268586,
+   "lone_pair_domains_3d": 1,
+   "correct": true,
+   "lobes_ok": true,
+   "class_ok": true,
+   "table_ok": true
+  },
+  {
+   "formula": "O3",
+   "expected_ax": "AX2E",
+   "expected_geo": "bent",
+   "status": 200,
+   "ax": "AX2E",
+   "geo": "bent",
+   "egeo": "trigonal planar",
+   "source": "curated",
+   "ve": 18,
+   "electron_ok": true,
+   "fc_ok": true,
+   "resonance": 2,
+   "flags": {
+    "electron_deficient": false,
+    "expanded_octet": false,
+    "odd_electron": false
+   },
+   "s3d": "experimental_geometry",
+   "evidence": "experimental",
+   "angles": [
+    [
+     "116.80°",
+     1,
+     116.8,
+     116.8
+    ]
+   ],
+   "preferred": [
+    "116.80°"
+   ],
+   "pref_type": [
+    "experimental"
+   ],
+   "vsepr_pred": "<120°",
+   "max_angle_dev": 0.0,
+   "max_len_dev": 2.220446049250313e-16,
+   "lone_pair_domains_3d": 1,
+   "correct": true,
+   "lobes_ok": true,
+   "class_ok": true,
+   "table_ok": true
+  },
+  {
+   "formula": "NO2-",
+   "expected_ax": "AX2E",
+   "expected_geo": "bent",
+   "status": 200,
+   "ax": "AX2E",
+   "geo": "bent",
+   "egeo": "trigonal planar",
+   "source": "deterministic",
+   "ve": 18,
+   "electron_ok": true,
+   "fc_ok": true,
+   "resonance": 2,
+   "flags": {
+    "electron_deficient": false,
+    "expanded_octet": false,
+    "odd_electron": false
+   },
+   "s3d": "idealized_vsepr",
+   "evidence": "ideal_vsepr",
+   "angles": [
+    [
+     "120.0°",
+     1,
+     120.001,
+     null
+    ]
+   ],
+   "preferred": [
+    "<120°"
+   ],
+   "pref_type": [
+    "ideal_vsepr"
+   ],
+   "vsepr_pred": "<120°",
+   "max_angle_dev": 0.0,
+   "max_len_dev": 0.0,
+   "lone_pair_domains_3d": 1,
+   "correct": true,
+   "lobes_ok": true,
+   "class_ok": true,
+   "table_ok": true
+  },
+  {
+   "formula": "NOCl",
+   "expected_ax": "AX2E",
+   "expected_geo": "bent",
+   "status": 200,
+   "ax": "AX2E",
+   "geo": "bent",
+   "egeo": "trigonal planar",
+   "source": "deterministic",
+   "ve": 18,
+   "electron_ok": true,
+   "fc_ok": true,
+   "resonance": 1,
+   "flags": {
+    "electron_deficient": false,
+    "expanded_octet": false,
+    "odd_electron": false
+   },
+   "s3d": "idealized_vsepr",
+   "evidence": "ideal_vsepr",
+   "angles": [
+    [
+     "120.0°",
+     1,
+     120.001,
+     null
+    ]
+   ],
+   "preferred": [
+    "<120°"
+   ],
+   "pref_type": [
+    "ideal_vsepr"
+   ],
+   "vsepr_pred": "<120°",
+   "max_angle_dev": 0.0,
+   "max_len_dev": 0.0,
+   "lone_pair_domains_3d": 1,
+   "correct": true,
+   "lobes_ok": true,
+   "class_ok": true,
+   "table_ok": true
+  },
+  {
+   "formula": "NOF",
+   "expected_ax": "AX2E",
+   "expected_geo": "bent",
+   "status": 200,
+   "ax": "AX2E",
+   "geo": "bent",
+   "egeo": "trigonal planar",
+   "source": "deterministic",
+   "ve": 18,
+   "electron_ok": true,
+   "fc_ok": true,
+   "resonance": 1,
+   "flags": {
+    "electron_deficient": false,
+    "expanded_octet": false,
+    "odd_electron": false
+   },
+   "s3d": "idealized_vsepr",
+   "evidence": "ideal_vsepr",
+   "angles": [
+    [
+     "120.0°",
+     1,
+     120.001,
+     null
+    ]
+   ],
+   "preferred": [
+    "<120°"
+   ],
+   "pref_type": [
+    "ideal_vsepr"
+   ],
+   "vsepr_pred": "<120°",
+   "max_angle_dev": 0.0,
+   "max_len_dev": 0.0,
+   "lone_pair_domains_3d": 1,
+   "correct": true,
+   "lobes_ok": true,
+   "class_ok": true,
+   "table_ok": true
+  },
+  {
+   "formula": "CH4",
+   "expected_ax": "AX4",
+   "expected_geo": "tetrahedral",
+   "status": 200,
+   "ax": "AX4",
+   "geo": "tetrahedral",
+   "egeo": "tetrahedral",
+   "source": "curated",
+   "ve": 8,
+   "electron_ok": true,
+   "fc_ok": true,
+   "resonance": 1,
+   "flags": {
+    "electron_deficient": false,
+    "expanded_octet": false,
+    "odd_electron": false
+   },
+   "s3d": "experimental_geometry",
+   "evidence": "experimental",
+   "angles": [
+    [
+     "109.47°",
+     6,
+     109.471,
+     109.471
+    ]
+   ],
+   "preferred": [
+    "109.47°"
+   ],
+   "pref_type": [
+    "experimental"
+   ],
+   "vsepr_pred": "109.5°",
+   "max_angle_dev": 0.0002206344906880986,
+   "max_len_dev": 3.508683022745984e-05,
+   "lone_pair_domains_3d": 0,
+   "correct": true,
+   "lobes_ok": true,
+   "class_ok": true,
+   "table_ok": true
+  },
+  {
+   "formula": "CCl4",
+   "expected_ax": "AX4",
+   "expected_geo": "tetrahedral",
+   "status": 200,
+   "ax": "AX4",
+   "geo": "tetrahedral",
+   "egeo": "tetrahedral",
+   "source": "deterministic",
+   "ve": 32,
+   "electron_ok": true,
+   "fc_ok": true,
+   "resonance": 1,
+   "flags": {
+    "electron_deficient": false,
+    "expanded_octet": false,
+    "odd_electron": false
+   },
+   "s3d": "idealized_vsepr",
+   "evidence": "ideal_vsepr",
+   "angles": [
+    [
+     "109.5°",
+     6,
+     109.471,
+     null
+    ]
+   ],
+   "preferred": [
+    "109.5°"
+   ],
+   "pref_type": [
+    "ideal_vsepr"
+   ],
+   "vsepr_pred": "109.5°",
+   "max_angle_dev": 0.0,
+   "max_len_dev": 0.0,
+   "lone_pair_domains_3d": 0,
+   "correct": true,
+   "lobes_ok": true,
+   "class_ok": true,
+   "table_ok": true
+  },
+  {
+   "formula": "SiF4",
+   "expected_ax": "AX4",
+   "expected_geo": "tetrahedral",
+   "status": 200,
+   "ax": "AX4",
+   "geo": "tetrahedral",
+   "egeo": "tetrahedral",
+   "source": "deterministic",
+   "ve": 32,
+   "electron_ok": true,
+   "fc_ok": true,
+   "resonance": 1,
+   "flags": {
+    "electron_deficient": false,
+    "expanded_octet": false,
+    "odd_electron": false
+   },
+   "s3d": "idealized_vsepr",
+   "evidence": "ideal_vsepr",
+   "angles": [
+    [
+     "109.5°",
+     6,
+     109.471,
+     null
+    ]
+   ],
+   "preferred": [
+    "109.5°"
+   ],
+   "pref_type": [
+    "ideal_vsepr"
+   ],
+   "vsepr_pred": "109.5°",
+   "max_angle_dev": 0.0,
+   "max_len_dev": 0.0,
+   "lone_pair_domains_3d": 0,
+   "correct": true,
+   "lobes_ok": true,
+   "class_ok": true,
+   "table_ok": true
+  },
+  {
+   "formula": "SiCl4",
+   "expected_ax": "AX4",
+   "expected_geo": "tetrahedral",
+   "status": 200,
+   "ax": "AX4",
+   "geo": "tetrahedral",
+   "egeo": "tetrahedral",
+   "source": "deterministic",
+   "ve": 32,
+   "electron_ok": true,
+   "fc_ok": true,
+   "resonance": 1,
+   "flags": {
+    "electron_deficient": false,
+    "expanded_octet": false,
+    "odd_electron": false
+   },
+   "s3d": "idealized_vsepr",
+   "evidence": "ideal_vsepr",
+   "angles": [
+    [
+     "109.5°",
+     6,
+     109.471,
+     null
+    ]
+   ],
+   "preferred": [
+    "109.5°"
+   ],
+   "pref_type": [
+    "ideal_vsepr"
+   ],
+   "vsepr_pred": "109.5°",
+   "max_angle_dev": 0.0,
+   "max_len_dev": 0.0,
+   "lone_pair_domains_3d": 0,
+   "correct": true,
+   "lobes_ok": true,
+   "class_ok": true,
+   "table_ok": true
+  },
+  {
+   "formula": "NH4+",
+   "expected_ax": "AX4",
+   "expected_geo": "tetrahedral",
+   "status": 200,
+   "ax": "AX4",
+   "geo": "tetrahedral",
+   "egeo": "tetrahedral",
+   "source": "curated",
+   "ve": 8,
+   "electron_ok": true,
+   "fc_ok": true,
+   "resonance": 1,
+   "flags": {
+    "electron_deficient": false,
+    "expanded_octet": false,
+    "odd_electron": false
+   },
+   "s3d": "idealized_vsepr",
+   "evidence": "ideal_vsepr",
+   "angles": [
+    [
+     "109.5°",
+     6,
+     109.471,
+     null
+    ]
+   ],
+   "preferred": [
+    "109.5°"
+   ],
+   "pref_type": [
+    "ideal_vsepr"
+   ],
+   "vsepr_pred": "109.5°",
+   "max_angle_dev": 0.0,
+   "max_len_dev": 0.0,
+   "lone_pair_domains_3d": 0,
+   "correct": true,
+   "lobes_ok": true,
+   "class_ok": true,
+   "table_ok": true
+  },
+  {
+   "formula": "BF4-",
+   "expected_ax": "AX4",
+   "expected_geo": "tetrahedral",
+   "status": 200,
+   "ax": "AX4",
+   "geo": "tetrahedral",
+   "egeo": "tetrahedral",
+   "source": "deterministic",
+   "ve": 32,
+   "electron_ok": true,
+   "fc_ok": true,
+   "resonance": 1,
+   "flags": {
+    "electron_deficient": false,
+    "expanded_octet": false,
+    "odd_electron": false
+   },
+   "s3d": "idealized_vsepr",
+   "evidence": "ideal_vsepr",
+   "angles": [
+    [
+     "109.5°",
+     6,
+     109.471,
+     null
+    ]
+   ],
+   "preferred": [
+    "109.5°"
+   ],
+   "pref_type": [
+    "ideal_vsepr"
+   ],
+   "vsepr_pred": "109.5°",
+   "max_angle_dev": 0.0,
+   "max_len_dev": 0.0,
+   "lone_pair_domains_3d": 0,
+   "correct": true,
+   "lobes_ok": true,
+   "class_ok": true,
+   "table_ok": true
+  },
+  {
+   "formula": "BH4-",
+   "expected_ax": "AX4",
+   "expected_geo": "tetrahedral",
+   "status": 200,
+   "ax": "AX4",
+   "geo": "tetrahedral",
+   "egeo": "tetrahedral",
+   "source": "deterministic",
+   "ve": 8,
+   "electron_ok": true,
+   "fc_ok": true,
+   "resonance": 1,
+   "flags": {
+    "electron_deficient": false,
+    "expanded_octet": false,
+    "odd_electron": false
+   },
+   "s3d": "idealized_vsepr",
+   "evidence": "ideal_vsepr",
+   "angles": [
+    [
+     "109.5°",
+     6,
+     109.471,
+     null
+    ]
+   ],
+   "preferred": [
+    "109.5°"
+   ],
+   "pref_type": [
+    "ideal_vsepr"
+   ],
+   "vsepr_pred": "109.5°",
+   "max_angle_dev": 0.0,
+   "max_len_dev": 0.0,
+   "lone_pair_domains_3d": 0,
+   "correct": true,
+   "lobes_ok": true,
+   "class_ok": true,
+   "table_ok": true
+  },
+  {
+   "formula": "AlCl4-",
+   "expected_ax": "AX4",
+   "expected_geo": "tetrahedral",
+   "status": 200,
+   "ax": "AX4",
+   "geo": "tetrahedral",
+   "egeo": "tetrahedral",
+   "source": "deterministic",
+   "ve": 32,
+   "electron_ok": true,
+   "fc_ok": true,
+   "resonance": 1,
+   "flags": {
+    "electron_deficient": false,
+    "expanded_octet": false,
+    "odd_electron": false
+   },
+   "s3d": "idealized_vsepr",
+   "evidence": "ideal_vsepr",
+   "angles": [
+    [
+     "109.5°",
+     6,
+     109.471,
+     null
+    ]
+   ],
+   "preferred": [
+    "109.5°"
+   ],
+   "pref_type": [
+    "ideal_vsepr"
+   ],
+   "vsepr_pred": "109.5°",
+   "max_angle_dev": 0.0,
+   "max_len_dev": 0.0,
+   "lone_pair_domains_3d": 0,
+   "correct": true,
+   "lobes_ok": true,
+   "class_ok": true,
+   "table_ok": true
+  },
+  {
+   "formula": "PO4^3-",
+   "expected_ax": "AX4",
+   "expected_geo": "tetrahedral",
+   "status": 200,
+   "ax": "AX4",
+   "geo": "tetrahedral",
+   "egeo": "tetrahedral",
+   "source": "deterministic",
+   "ve": 32,
+   "electron_ok": true,
+   "fc_ok": true,
+   "resonance": 4,
+   "flags": {
+    "electron_deficient": false,
+    "expanded_octet": true,
+    "odd_electron": false
+   },
+   "s3d": "idealized_vsepr",
+   "evidence": "ideal_vsepr",
+   "angles": [
+    [
+     "109.5°",
+     6,
+     109.471,
+     null
+    ]
+   ],
+   "preferred": [
+    "109.5°"
+   ],
+   "pref_type": [
+    "ideal_vsepr"
+   ],
+   "vsepr_pred": "109.5°",
+   "max_angle_dev": 0.0,
+   "max_len_dev": 0.0,
+   "lone_pair_domains_3d": 0,
+   "correct": true,
+   "lobes_ok": true,
+   "class_ok": true,
+   "table_ok": true
+  },
+  {
+   "formula": "SO4^2-",
+   "expected_ax": "AX4",
+   "expected_geo": "tetrahedral",
+   "status": 200,
+   "ax": "AX4",
+   "geo": "tetrahedral",
+   "egeo": "tetrahedral",
+   "source": "deterministic",
+   "ve": 32,
+   "electron_ok": true,
+   "fc_ok": true,
+   "resonance": 6,
+   "flags": {
+    "electron_deficient": false,
+    "expanded_octet": true,
+    "odd_electron": false
+   },
+   "s3d": "idealized_vsepr",
+   "evidence": "ideal_vsepr",
+   "angles": [
+    [
+     "109.5°",
+     6,
+     109.471,
+     null
+    ]
+   ],
+   "preferred": [
+    "109.5°"
+   ],
+   "pref_type": [
+    "ideal_vsepr"
+   ],
+   "vsepr_pred": "109.5°",
+   "max_angle_dev": 0.0,
+   "max_len_dev": 0.0,
+   "lone_pair_domains_3d": 0,
+   "correct": true,
+   "lobes_ok": true,
+   "class_ok": true,
+   "table_ok": true
+  },
+  {
+   "formula": "ClO4-",
+   "expected_ax": "AX4",
+   "expected_geo": "tetrahedral",
+   "status": 200,
+   "ax": "AX4",
+   "geo": "tetrahedral",
+   "egeo": "tetrahedral",
+   "source": "deterministic",
+   "ve": 32,
+   "electron_ok": true,
+   "fc_ok": true,
+   "resonance": 4,
+   "flags": {
+    "electron_deficient": false,
+    "expanded_octet": true,
+    "odd_electron": false
+   },
+   "s3d": "idealized_vsepr",
+   "evidence": "ideal_vsepr",
+   "angles": [
+    [
+     "109.5°",
+     6,
+     109.471,
+     null
+    ]
+   ],
+   "preferred": [
+    "109.5°"
+   ],
+   "pref_type": [
+    "ideal_vsepr"
+   ],
+   "vsepr_pred": "109.5°",
+   "max_angle_dev": 0.0,
+   "max_len_dev": 0.0,
+   "lone_pair_domains_3d": 0,
+   "correct": true,
+   "lobes_ok": true,
+   "class_ok": true,
+   "table_ok": true
+  },
+  {
+   "formula": "POCl3",
+   "expected_ax": "AX4",
+   "expected_geo": "tetrahedral",
+   "status": 200,
+   "ax": "AX4",
+   "geo": "tetrahedral",
+   "egeo": "tetrahedral",
+   "source": "deterministic",
+   "ve": 32,
+   "electron_ok": true,
+   "fc_ok": true,
+   "resonance": 1,
+   "flags": {
+    "electron_deficient": false,
+    "expanded_octet": true,
+    "odd_electron": false
+   },
+   "s3d": "idealized_vsepr",
+   "evidence": "ideal_vsepr",
+   "angles": [
+    [
+     "109.5°",
+     6,
+     109.471,
+     null
+    ]
+   ],
+   "preferred": [
+    "109.5°"
+   ],
+   "pref_type": [
+    "ideal_vsepr"
+   ],
+   "vsepr_pred": "109.5°",
+   "max_angle_dev": 0.0,
+   "max_len_dev": 0.0,
+   "lone_pair_domains_3d": 0,
+   "correct": true,
+   "lobes_ok": true,
+   "class_ok": true,
+   "table_ok": true
+  },
+  {
+   "formula": "SO2Cl2",
+   "expected_ax": "AX4",
+   "expected_geo": "tetrahedral",
+   "status": 200,
+   "ax": "AX4",
+   "geo": "tetrahedral",
+   "egeo": "tetrahedral",
+   "source": "deterministic",
+   "ve": 32,
+   "electron_ok": true,
+   "fc_ok": true,
+   "resonance": 1,
+   "flags": {
+    "electron_deficient": false,
+    "expanded_octet": true,
+    "odd_electron": false
+   },
+   "s3d": "idealized_vsepr",
+   "evidence": "ideal_vsepr",
+   "angles": [
+    [
+     "109.5°",
+     6,
+     109.471,
+     null
+    ]
+   ],
+   "preferred": [
+    "109.5°"
+   ],
+   "pref_type": [
+    "ideal_vsepr"
+   ],
+   "vsepr_pred": "109.5°",
+   "max_angle_dev": 0.0,
+   "max_len_dev": 0.0,
+   "lone_pair_domains_3d": 0,
+   "correct": true,
+   "lobes_ok": true,
+   "class_ok": true,
+   "table_ok": true
+  },
+  {
+   "formula": "XeO4",
+   "expected_ax": "AX4",
+   "expected_geo": "tetrahedral",
+   "status": 200,
+   "ax": "AX4",
+   "geo": "tetrahedral",
+   "egeo": "tetrahedral",
+   "source": "deterministic",
+   "ve": 32,
+   "electron_ok": true,
+   "fc_ok": true,
+   "resonance": 1,
+   "flags": {
+    "electron_deficient": false,
+    "expanded_octet": true,
+    "odd_electron": false
+   },
+   "s3d": "idealized_vsepr",
+   "evidence": "ideal_vsepr",
+   "angles": [
+    [
+     "109.5°",
+     6,
+     109.471,
+     null
+    ]
+   ],
+   "preferred": [
+    "109.5°"
+   ],
+   "pref_type": [
+    "ideal_vsepr"
+   ],
+   "vsepr_pred": "109.5°",
+   "max_angle_dev": 0.0,
+   "max_len_dev": 0.0,
+   "lone_pair_domains_3d": 0,
+   "correct": true,
+   "lobes_ok": true,
+   "class_ok": true,
+   "table_ok": true
+  },
+  {
+   "formula": "NH3",
+   "expected_ax": "AX3E",
+   "expected_geo": "trigonal pyramidal",
+   "status": 200,
+   "ax": "AX3E",
+   "geo": "trigonal pyramidal",
+   "egeo": "tetrahedral",
+   "source": "curated",
+   "ve": 8,
+   "electron_ok": true,
+   "fc_ok": true,
+   "resonance": 1,
+   "flags": {
+    "electron_deficient": false,
+    "expanded_octet": false,
+    "odd_electron": false
+   },
+   "s3d": "experimental_geometry",
+   "evidence": "experimental",
+   "angles": [
+    [
+     "106.67°",
+     3,
+     106.67,
+     106.67
+    ]
+   ],
+   "preferred": [
+    "106.67°"
+   ],
+   "pref_type": [
+    "experimental"
+   ],
+   "vsepr_pred": "<109.5°",
+   "max_angle_dev": 6.480149750132114e-12,
+   "max_len_dev": 1.2789769243681803e-13,
+   "lone_pair_domains_3d": 1,
+   "correct": true,
+   "lobes_ok": true,
+   "class_ok": true,
+   "table_ok": true
+  },
+  {
+   "formula": "NF3",
+   "expected_ax": "AX3E",
+   "expected_geo": "trigonal pyramidal",
+   "status": 200,
+   "ax": "AX3E",
+   "geo": "trigonal pyramidal",
+   "egeo": "tetrahedral",
+   "source": "curated",
+   "ve": 26,
+   "electron_ok": true,
+   "fc_ok": true,
+   "resonance": 1,
+   "flags": {
+    "electron_deficient": false,
+    "expanded_octet": false,
+    "odd_electron": false
+   },
+   "s3d": "experimental_geometry",
+   "evidence": "experimental",
+   "angles": [
+    [
+     "102.37°",
+     3,
+     102.368,
+     102.37
+    ]
+   ],
+   "preferred": [
+    "102.37°"
+   ],
+   "pref_type": [
+    "experimental"
+   ],
+   "vsepr_pred": "<109.5°",
+   "max_angle_dev": 0.0020234260882716626,
+   "max_len_dev": 0.000230092652977687,
+   "lone_pair_domains_3d": 1,
+   "correct": true,
+   "lobes_ok": true,
+   "class_ok": true,
+   "table_ok": true
+  },
+  {
+   "formula": "PH3",
+   "expected_ax": "AX3E",
+   "expected_geo": "trigonal pyramidal",
+   "status": 200,
+   "ax": "AX3E",
+   "geo": "trigonal pyramidal",
+   "egeo": "tetrahedral",
+   "source": "deterministic",
+   "ve": 8,
+   "electron_ok": true,
+   "fc_ok": true,
+   "resonance": 1,
+   "flags": {
+    "electron_deficient": false,
+    "expanded_octet": false,
+    "odd_electron": false
+   },
+   "s3d": "idealized_vsepr",
+   "evidence": "ideal_vsepr",
+   "angles": [
+    [
+     "109.5°",
+     3,
+     109.471,
+     null
+    ]
+   ],
+   "preferred": [
+    "<109.5°"
+   ],
+   "pref_type": [
+    "ideal_vsepr"
+   ],
+   "vsepr_pred": "<109.5°",
+   "max_angle_dev": 0.0,
+   "max_len_dev": 0.0,
+   "lone_pair_domains_3d": 1,
+   "correct": true,
+   "lobes_ok": true,
+   "class_ok": true,
+   "table_ok": true
+  },
+  {
+   "formula": "PCl3",
+   "expected_ax": "AX3E",
+   "expected_geo": "trigonal pyramidal",
+   "status": 200,
+   "ax": "AX3E",
+   "geo": "trigonal pyramidal",
+   "egeo": "tetrahedral",
+   "source": "deterministic",
+   "ve": 26,
+   "electron_ok": true,
+   "fc_ok": true,
+   "resonance": 1,
+   "flags": {
+    "electron_deficient": false,
+    "expanded_octet": false,
+    "odd_electron": false
+   },
+   "s3d": "idealized_vsepr",
+   "evidence": "ideal_vsepr",
+   "angles": [
+    [
+     "109.5°",
+     3,
+     109.471,
+     null
+    ]
+   ],
+   "preferred": [
+    "<109.5°"
+   ],
+   "pref_type": [
+    "ideal_vsepr"
+   ],
+   "vsepr_pred": "<109.5°",
+   "max_angle_dev": 0.0,
+   "max_len_dev": 0.0,
+   "lone_pair_domains_3d": 1,
+   "correct": true,
+   "lobes_ok": true,
+   "class_ok": true,
+   "table_ok": true
+  },
+  {
+   "formula": "PF3",
+   "expected_ax": "AX3E",
+   "expected_geo": "trigonal pyramidal",
+   "status": 200,
+   "ax": "AX3E",
+   "geo": "trigonal pyramidal",
+   "egeo": "tetrahedral",
+   "source": "deterministic",
+   "ve": 26,
+   "electron_ok": true,
+   "fc_ok": true,
+   "resonance": 1,
+   "flags": {
+    "electron_deficient": false,
+    "expanded_octet": false,
+    "odd_electron": false
+   },
+   "s3d": "idealized_vsepr",
+   "evidence": "ideal_vsepr",
+   "angles": [
+    [
+     "109.5°",
+     3,
+     109.471,
+     null
+    ]
+   ],
+   "preferred": [
+    "<109.5°"
+   ],
+   "pref_type": [
+    "ideal_vsepr"
+   ],
+   "vsepr_pred": "<109.5°",
+   "max_angle_dev": 0.0,
+   "max_len_dev": 0.0,
+   "lone_pair_domains_3d": 1,
+   "correct": true,
+   "lobes_ok": true,
+   "class_ok": true,
+   "table_ok": true
+  },
+  {
+   "formula": "H3O+",
+   "expected_ax": "AX3E",
+   "expected_geo": "trigonal pyramidal",
+   "status": 200,
+   "ax": "AX3E",
+   "geo": "trigonal pyramidal",
+   "egeo": "tetrahedral",
+   "source": "curated",
+   "ve": 8,
+   "electron_ok": true,
+   "fc_ok": true,
+   "resonance": 1,
+   "flags": {
+    "electron_deficient": false,
+    "expanded_octet": false,
+    "odd_electron": false
+   },
+   "s3d": "idealized_vsepr",
+   "evidence": "ideal_vsepr",
+   "angles": [
+    [
+     "109.5°",
+     3,
+     109.471,
+     null
+    ]
+   ],
+   "preferred": [
+    "<109.5°"
+   ],
+   "pref_type": [
+    "ideal_vsepr"
+   ],
+   "vsepr_pred": "<109.5°",
+   "max_angle_dev": 0.0,
+   "max_len_dev": 0.0,
+   "lone_pair_domains_3d": 1,
+   "correct": true,
+   "lobes_ok": true,
+   "class_ok": true,
+   "table_ok": true
+  },
+  {
+   "formula": "SO3^2-",
+   "expected_ax": "AX3E",
+   "expected_geo": "trigonal pyramidal",
+   "status": 200,
+   "ax": "AX3E",
+   "geo": "trigonal pyramidal",
+   "egeo": "tetrahedral",
+   "source": "deterministic",
+   "ve": 26,
+   "electron_ok": true,
+   "fc_ok": true,
+   "resonance": 3,
+   "flags": {
+    "electron_deficient": false,
+    "expanded_octet": true,
+    "odd_electron": false
+   },
+   "s3d": "idealized_vsepr",
+   "evidence": "ideal_vsepr",
+   "angles": [
+    [
+     "109.5°",
+     3,
+     109.471,
+     null
+    ]
+   ],
+   "preferred": [
+    "<109.5°"
+   ],
+   "pref_type": [
+    "ideal_vsepr"
+   ],
+   "vsepr_pred": "<109.5°",
+   "max_angle_dev": 0.0,
+   "max_len_dev": 0.0,
+   "lone_pair_domains_3d": 1,
+   "correct": true,
+   "lobes_ok": true,
+   "class_ok": true,
+   "table_ok": true
+  },
+  {
+   "formula": "ClO3-",
+   "expected_ax": "AX3E",
+   "expected_geo": "trigonal pyramidal",
+   "status": 200,
+   "ax": "AX3E",
+   "geo": "trigonal pyramidal",
+   "egeo": "tetrahedral",
+   "source": "deterministic",
+   "ve": 26,
+   "electron_ok": true,
+   "fc_ok": true,
+   "resonance": 3,
+   "flags": {
+    "electron_deficient": false,
+    "expanded_octet": true,
+    "odd_electron": false
+   },
+   "s3d": "idealized_vsepr",
+   "evidence": "ideal_vsepr",
+   "angles": [
+    [
+     "109.5°",
+     3,
+     109.471,
+     null
+    ]
+   ],
+   "preferred": [
+    "<109.5°"
+   ],
+   "pref_type": [
+    "ideal_vsepr"
+   ],
+   "vsepr_pred": "<109.5°",
+   "max_angle_dev": 0.0,
+   "max_len_dev": 0.0,
+   "lone_pair_domains_3d": 1,
+   "correct": true,
+   "lobes_ok": true,
+   "class_ok": true,
+   "table_ok": true
+  },
+  {
+   "formula": "XeO3",
+   "expected_ax": "AX3E",
+   "expected_geo": "trigonal pyramidal",
+   "status": 200,
+   "ax": "AX3E",
+   "geo": "trigonal pyramidal",
+   "egeo": "tetrahedral",
+   "source": "deterministic",
+   "ve": 26,
+   "electron_ok": true,
+   "fc_ok": true,
+   "resonance": 1,
+   "flags": {
+    "electron_deficient": false,
+    "expanded_octet": true,
+    "odd_electron": false
+   },
+   "s3d": "idealized_vsepr",
+   "evidence": "ideal_vsepr",
+   "angles": [
+    [
+     "109.5°",
+     3,
+     109.471,
+     null
+    ]
+   ],
+   "preferred": [
+    "<109.5°"
+   ],
+   "pref_type": [
+    "ideal_vsepr"
+   ],
+   "vsepr_pred": "<109.5°",
+   "max_angle_dev": 0.0,
+   "max_len_dev": 0.0,
+   "lone_pair_domains_3d": 1,
+   "correct": true,
+   "lobes_ok": true,
+   "class_ok": true,
+   "table_ok": true
+  },
+  {
+   "formula": "SOCl2",
+   "expected_ax": "AX3E",
+   "expected_geo": "trigonal pyramidal",
+   "status": 200,
+   "ax": "AX3E",
+   "geo": "trigonal pyramidal",
+   "egeo": "tetrahedral",
+   "source": "deterministic",
+   "ve": 26,
+   "electron_ok": true,
+   "fc_ok": true,
+   "resonance": 1,
+   "flags": {
+    "electron_deficient": false,
+    "expanded_octet": true,
+    "odd_electron": false
+   },
+   "s3d": "idealized_vsepr",
+   "evidence": "ideal_vsepr",
+   "angles": [
+    [
+     "109.5°",
+     3,
+     109.471,
+     null
+    ]
+   ],
+   "preferred": [
+    "<109.5°"
+   ],
+   "pref_type": [
+    "ideal_vsepr"
+   ],
+   "vsepr_pred": "<109.5°",
+   "max_angle_dev": 0.0,
+   "max_len_dev": 0.0,
+   "lone_pair_domains_3d": 1,
+   "correct": true,
+   "lobes_ok": true,
+   "class_ok": true,
+   "table_ok": true
+  },
+  {
+   "formula": "H2O",
+   "expected_ax": "AX2E2",
+   "expected_geo": "bent",
+   "status": 200,
+   "ax": "AX2E2",
+   "geo": "bent",
+   "egeo": "tetrahedral",
+   "source": "curated",
+   "ve": 8,
+   "electron_ok": true,
+   "fc_ok": true,
+   "resonance": 1,
+   "flags": {
+    "electron_deficient": false,
+    "expanded_octet": false,
+    "odd_electron": false
+   },
+   "s3d": "experimental_geometry",
+   "evidence": "experimental",
+   "angles": [
+    [
+     "104.48°",
+     1,
+     104.478,
+     104.4776
+    ]
+   ],
+   "preferred": [
+    "104.48°"
+   ],
+   "pref_type": [
+    "experimental"
+   ],
+   "vsepr_pred": "<109.5°",
+   "max_angle_dev": 1.1368683772161603e-13,
+   "max_len_dev": 3.3306690738754696e-16,
+   "lone_pair_domains_3d": 2,
+   "correct": true,
+   "lobes_ok": true,
+   "class_ok": true,
+   "table_ok": true
+  },
+  {
+   "formula": "H2S",
+   "expected_ax": "AX2E2",
+   "expected_geo": "bent",
+   "status": 200,
+   "ax": "AX2E2",
+   "geo": "bent",
+   "egeo": "tetrahedral",
+   "source": "deterministic",
+   "ve": 8,
+   "electron_ok": true,
+   "fc_ok": true,
+   "resonance": 1,
+   "flags": {
+    "electron_deficient": false,
+    "expanded_octet": false,
+    "odd_electron": false
+   },
+   "s3d": "idealized_vsepr",
+   "evidence": "ideal_vsepr",
+   "angles": [
+    [
+     "109.5°",
+     1,
+     109.471,
+     null
+    ]
+   ],
+   "preferred": [
+    "<109.5°"
+   ],
+   "pref_type": [
+    "ideal_vsepr"
+   ],
+   "vsepr_pred": "<109.5°",
+   "max_angle_dev": 0.0,
+   "max_len_dev": 0.0,
+   "lone_pair_domains_3d": 2,
+   "correct": true,
+   "lobes_ok": true,
+   "class_ok": true,
+   "table_ok": true
+  },
+  {
+   "formula": "OF2",
+   "expected_ax": "AX2E2",
+   "expected_geo": "bent",
+   "status": 200,
+   "ax": "AX2E2",
+   "geo": "bent",
+   "egeo": "tetrahedral",
+   "source": "deterministic",
+   "ve": 20,
+   "electron_ok": true,
+   "fc_ok": true,
+   "resonance": 1,
+   "flags": {
+    "electron_deficient": false,
+    "expanded_octet": false,
+    "odd_electron": false
+   },
+   "s3d": "idealized_vsepr",
+   "evidence": "ideal_vsepr",
+   "angles": [
+    [
+     "109.5°",
+     1,
+     109.471,
+     null
+    ]
+   ],
+   "preferred": [
+    "<109.5°"
+   ],
+   "pref_type": [
+    "ideal_vsepr"
+   ],
+   "vsepr_pred": "<109.5°",
+   "max_angle_dev": 0.0,
+   "max_len_dev": 0.0,
+   "lone_pair_domains_3d": 2,
+   "correct": true,
+   "lobes_ok": true,
+   "class_ok": true,
+   "table_ok": true
+  },
+  {
+   "formula": "SCl2",
+   "expected_ax": "AX2E2",
+   "expected_geo": "bent",
+   "status": 200,
+   "ax": "AX2E2",
+   "geo": "bent",
+   "egeo": "tetrahedral",
+   "source": "deterministic",
+   "ve": 20,
+   "electron_ok": true,
+   "fc_ok": true,
+   "resonance": 1,
+   "flags": {
+    "electron_deficient": false,
+    "expanded_octet": false,
+    "odd_electron": false
+   },
+   "s3d": "idealized_vsepr",
+   "evidence": "ideal_vsepr",
+   "angles": [
+    [
+     "109.5°",
+     1,
+     109.471,
+     null
+    ]
+   ],
+   "preferred": [
+    "<109.5°"
+   ],
+   "pref_type": [
+    "ideal_vsepr"
+   ],
+   "vsepr_pred": "<109.5°",
+   "max_angle_dev": 0.0,
+   "max_len_dev": 0.0,
+   "lone_pair_domains_3d": 2,
+   "correct": true,
+   "lobes_ok": true,
+   "class_ok": true,
+   "table_ok": true
+  },
+  {
+   "formula": "ClO2-",
+   "expected_ax": "AX2E2",
+   "expected_geo": "bent",
+   "status": 200,
+   "ax": "AX2E2",
+   "geo": "bent",
+   "egeo": "tetrahedral",
+   "source": "deterministic",
+   "ve": 20,
+   "electron_ok": true,
+   "fc_ok": true,
+   "resonance": 2,
+   "flags": {
+    "electron_deficient": false,
+    "expanded_octet": true,
+    "odd_electron": false
+   },
+   "s3d": "idealized_vsepr",
+   "evidence": "ideal_vsepr",
+   "angles": [
+    [
+     "109.5°",
+     1,
+     109.471,
+     null
+    ]
+   ],
+   "preferred": [
+    "<109.5°"
+   ],
+   "pref_type": [
+    "ideal_vsepr"
+   ],
+   "vsepr_pred": "<109.5°",
+   "max_angle_dev": 0.0,
+   "max_len_dev": 0.0,
+   "lone_pair_domains_3d": 2,
+   "correct": true,
+   "lobes_ok": true,
+   "class_ok": true,
+   "table_ok": true
+  },
+  {
+   "formula": "NH2-",
+   "expected_ax": "AX2E2",
+   "expected_geo": "bent",
+   "status": 200,
+   "ax": "AX2E2",
+   "geo": "bent",
+   "egeo": "tetrahedral",
+   "source": "deterministic",
+   "ve": 8,
+   "electron_ok": true,
+   "fc_ok": true,
+   "resonance": 1,
+   "flags": {
+    "electron_deficient": false,
+    "expanded_octet": false,
+    "odd_electron": false
+   },
+   "s3d": "idealized_vsepr",
+   "evidence": "ideal_vsepr",
+   "angles": [
+    [
+     "109.5°",
+     1,
+     109.471,
+     null
+    ]
+   ],
+   "preferred": [
+    "<109.5°"
+   ],
+   "pref_type": [
+    "ideal_vsepr"
+   ],
+   "vsepr_pred": "<109.5°",
+   "max_angle_dev": 0.0,
+   "max_len_dev": 0.0,
+   "lone_pair_domains_3d": 2,
+   "correct": true,
+   "lobes_ok": true,
+   "class_ok": true,
+   "table_ok": true
+  },
+  {
+   "formula": "PCl5",
+   "expected_ax": "AX5",
+   "expected_geo": "trigonal bipyramidal",
+   "status": 200,
+   "ax": "AX5",
+   "geo": "trigonal bipyramidal",
+   "egeo": "trigonal bipyramidal",
+   "source": "curated",
+   "ve": 40,
+   "electron_ok": true,
+   "fc_ok": true,
+   "resonance": 1,
+   "flags": {
+    "electron_deficient": false,
+    "expanded_octet": true,
+    "odd_electron": false
+   },
+   "s3d": "experimental_geometry",
+   "evidence": "experimental",
+   "angles": [
+    [
+     "90.00°",
+     6,
+     90.0,
+     90.0
+    ],
+    [
+     "120.00°",
+     3,
+     120.0,
+     120.0
+    ],
+    [
+     "180.00°",
+     1,
+     180.0,
+     180.0
+    ]
+   ],
+   "preferred": [
+    "90.00°",
+    "120.00°",
+    "180.00°"
+   ],
+   "pref_type": [
+    "experimental",
+    "experimental",
+    "experimental"
+   ],
+   "vsepr_pred": "90°, 120°, 180°",
+   "max_angle_dev": 1.5916157281026244e-12,
+   "max_len_dev": 3.2862601528904634e-14,
+   "lone_pair_domains_3d": 0,
+   "correct": true,
+   "lobes_ok": true,
+   "class_ok": true,
+   "table_ok": true
+  },
+  {
+   "formula": "PF5",
+   "expected_ax": "AX5",
+   "expected_geo": "trigonal bipyramidal",
+   "status": 200,
+   "ax": "AX5",
+   "geo": "trigonal bipyramidal",
+   "egeo": "trigonal bipyramidal",
+   "source": "deterministic",
+   "ve": 40,
+   "electron_ok": true,
+   "fc_ok": true,
+   "resonance": 1,
+   "flags": {
+    "electron_deficient": false,
+    "expanded_octet": true,
+    "odd_electron": false
+   },
+   "s3d": "idealized_vsepr",
+   "evidence": "ideal_vsepr",
+   "angles": [
+    [
+     "90.0°",
+     6,
+     90.0,
+     null
+    ],
+    [
+     "120.0°",
+     3,
+     119.999,
+     null
+    ],
+    [
+     "180.0°",
+     1,
+     180.0,
+     null
+    ]
+   ],
+   "preferred": [
+    "90°, 120°, 180°"
+   ],
+   "pref_type": [
+    "ideal_vsepr"
+   ],
+   "vsepr_pred": "90°, 120°, 180°",
+   "max_angle_dev": 0.0,
+   "max_len_dev": 0.0,
+   "lone_pair_domains_3d": 0,
+   "correct": true,
+   "lobes_ok": true,
+   "class_ok": true,
+   "table_ok": true
+  },
+  {
+   "formula": "SF4",
+   "expected_ax": "AX4E",
+   "expected_geo": "seesaw",
+   "status": 200,
+   "ax": "AX4E",
+   "geo": "seesaw",
+   "egeo": "trigonal bipyramidal",
+   "source": "curated",
+   "ve": 34,
+   "electron_ok": true,
+   "fc_ok": true,
+   "resonance": 1,
+   "flags": {
+    "electron_deficient": false,
+    "expanded_octet": true,
+    "odd_electron": false
+   },
+   "s3d": "experimental_geometry",
+   "evidence": "experimental",
+   "angles": [
+    [
+     "87.81°",
+     4,
+     87.81,
+     87.81
+    ],
+    [
+     "101.55°",
+     1,
+     101.55,
+     101.55
+    ],
+    [
+     "173.07°",
+     1,
+     173.07,
+     173.07
+    ]
+   ],
+   "preferred": [
+    "87.81°",
+    "101.55°",
+    "173.07°"
+   ],
+   "pref_type": [
+    "experimental",
+    "experimental",
+    "experimental"
+   ],
+   "vsepr_pred": "<90°, <120°, 180°",
+   "max_angle_dev": 0.0003165165267944303,
+   "max_len_dev": 2.6645352591003757e-15,
+   "lone_pair_domains_3d": 1,
+   "correct": true,
+   "lobes_ok": true,
+   "class_ok": true,
+   "table_ok": true
+  },
+  {
+   "formula": "SCl4",
+   "expected_ax": "AX4E",
+   "expected_geo": "seesaw",
+   "status": 200,
+   "ax": "AX4E",
+   "geo": "seesaw",
+   "egeo": "trigonal bipyramidal",
+   "source": "deterministic",
+   "ve": 34,
+   "electron_ok": true,
+   "fc_ok": true,
+   "resonance": 1,
+   "flags": {
+    "electron_deficient": false,
+    "expanded_octet": true,
+    "odd_electron": false
+   },
+   "s3d": "idealized_vsepr",
+   "evidence": "ideal_vsepr",
+   "angles": [
+    [
+     "90.0°",
+     4,
+     90.0,
+     null
+    ],
+    [
+     "120.0°",
+     1,
+     120.001,
+     null
+    ],
+    [
+     "180.0°",
+     1,
+     180.0,
+     null
+    ]
+   ],
+   "preferred": [
+    "<90°, <120°, 180°"
+   ],
+   "pref_type": [
+    "ideal_vsepr"
+   ],
+   "vsepr_pred": "<90°, <120°, 180°",
+   "max_angle_dev": 0.0,
+   "max_len_dev": 0.0,
+   "lone_pair_domains_3d": 1,
+   "correct": true,
+   "lobes_ok": true,
+   "class_ok": true,
+   "table_ok": true
+  },
+  {
+   "formula": "IF4+",
+   "expected_ax": "AX4E",
+   "expected_geo": "seesaw",
+   "status": 200,
+   "ax": "AX4E",
+   "geo": "seesaw",
+   "egeo": "trigonal bipyramidal",
+   "source": "deterministic",
+   "ve": 34,
+   "electron_ok": true,
+   "fc_ok": true,
+   "resonance": 1,
+   "flags": {
+    "electron_deficient": false,
+    "expanded_octet": true,
+    "odd_electron": false
+   },
+   "s3d": "idealized_vsepr",
+   "evidence": "ideal_vsepr",
+   "angles": [
+    [
+     "90.0°",
+     4,
+     90.0,
+     null
+    ],
+    [
+     "120.0°",
+     1,
+     120.001,
+     null
+    ],
+    [
+     "180.0°",
+     1,
+     180.0,
+     null
+    ]
+   ],
+   "preferred": [
+    "<90°, <120°, 180°"
+   ],
+   "pref_type": [
+    "ideal_vsepr"
+   ],
+   "vsepr_pred": "<90°, <120°, 180°",
+   "max_angle_dev": 0.0,
+   "max_len_dev": 0.0,
+   "lone_pair_domains_3d": 1,
+   "correct": true,
+   "lobes_ok": true,
+   "class_ok": true,
+   "table_ok": true
+  },
+  {
+   "formula": "XeO2F2",
+   "expected_ax": "AX4E",
+   "expected_geo": "seesaw",
+   "status": 200,
+   "ax": "AX4E",
+   "geo": "seesaw",
+   "egeo": "trigonal bipyramidal",
+   "source": "deterministic",
+   "ve": 34,
+   "electron_ok": true,
+   "fc_ok": true,
+   "resonance": 1,
+   "flags": {
+    "electron_deficient": false,
+    "expanded_octet": true,
+    "odd_electron": false
+   },
+   "s3d": "idealized_vsepr",
+   "evidence": "ideal_vsepr",
+   "angles": [
+    [
+     "90.0°",
+     4,
+     90.0,
+     null
+    ],
+    [
+     "120.0°",
+     1,
+     120.001,
+     null
+    ],
+    [
+     "180.0°",
+     1,
+     180.0,
+     null
+    ]
+   ],
+   "preferred": [
+    "<90°, <120°, 180°"
+   ],
+   "pref_type": [
+    "ideal_vsepr"
+   ],
+   "vsepr_pred": "<90°, <120°, 180°",
+   "max_angle_dev": 0.0,
+   "max_len_dev": 0.0,
+   "lone_pair_domains_3d": 1,
+   "correct": true,
+   "lobes_ok": true,
+   "class_ok": true,
+   "table_ok": true
+  },
+  {
+   "formula": "IOF3",
+   "expected_ax": "AX4E",
+   "expected_geo": "seesaw",
+   "status": 200,
+   "ax": "AX4E",
+   "geo": "seesaw",
+   "egeo": "trigonal bipyramidal",
+   "source": "deterministic",
+   "ve": 34,
+   "electron_ok": true,
+   "fc_ok": true,
+   "resonance": 1,
+   "flags": {
+    "electron_deficient": false,
+    "expanded_octet": true,
+    "odd_electron": false
+   },
+   "s3d": "idealized_vsepr",
+   "evidence": "ideal_vsepr",
+   "angles": [
+    [
+     "90.0°",
+     4,
+     90.0,
+     null
+    ],
+    [
+     "120.0°",
+     1,
+     120.001,
+     null
+    ],
+    [
+     "180.0°",
+     1,
+     180.0,
+     null
+    ]
+   ],
+   "preferred": [
+    "<90°, <120°, 180°"
+   ],
+   "pref_type": [
+    "ideal_vsepr"
+   ],
+   "vsepr_pred": "<90°, <120°, 180°",
+   "max_angle_dev": 0.0,
+   "max_len_dev": 0.0,
+   "lone_pair_domains_3d": 1,
+   "correct": true,
+   "lobes_ok": true,
+   "class_ok": true,
+   "table_ok": true
+  },
+  {
+   "formula": "ClF3",
+   "expected_ax": "AX3E2",
+   "expected_geo": "T-shaped",
+   "status": 200,
+   "ax": "AX3E2",
+   "geo": "T-shaped",
+   "egeo": "trigonal bipyramidal",
+   "source": "curated",
+   "ve": 28,
+   "electron_ok": true,
+   "fc_ok": true,
+   "resonance": 1,
+   "flags": {
+    "electron_deficient": false,
+    "expanded_octet": true,
+    "odd_electron": false
+   },
+   "s3d": "experimental_geometry",
+   "evidence": "experimental",
+   "angles": [
+    [
+     "87.45°",
+     2,
+     87.45,
+     87.45
+    ],
+    [
+     "174.90°",
+     1,
+     174.9,
+     174.9
+    ]
+   ],
+   "preferred": [
+    "87.45°",
+    "174.90°"
+   ],
+   "pref_type": [
+    "experimental",
+    "experimental"
+   ],
+   "vsepr_pred": "~90°, 180°",
+   "max_angle_dev": 2.842170943040401e-14,
+   "max_len_dev": 4.440892098500626e-16,
+   "lone_pair_domains_3d": 2,
+   "correct": true,
+   "lobes_ok": true,
+   "class_ok": true,
+   "table_ok": true
+  },
+  {
+   "formula": "BrF3",
+   "expected_ax": "AX3E2",
+   "expected_geo": "T-shaped",
+   "status": 200,
+   "ax": "AX3E2",
+   "geo": "T-shaped",
+   "egeo": "trigonal bipyramidal",
+   "source": "deterministic",
+   "ve": 28,
+   "electron_ok": true,
+   "fc_ok": true,
+   "resonance": 1,
+   "flags": {
+    "electron_deficient": false,
+    "expanded_octet": true,
+    "odd_electron": false
+   },
+   "s3d": "idealized_vsepr",
+   "evidence": "ideal_vsepr",
+   "angles": [
+    [
+     "90.0°",
+     2,
+     90.0,
+     null
+    ],
+    [
+     "180.0°",
+     1,
+     180.0,
+     null
+    ]
+   ],
+   "preferred": [
+    "~90°, 180°"
+   ],
+   "pref_type": [
+    "ideal_vsepr"
+   ],
+   "vsepr_pred": "~90°, 180°",
+   "max_angle_dev": 0.0,
+   "max_len_dev": 0.0,
+   "lone_pair_domains_3d": 2,
+   "correct": true,
+   "lobes_ok": true,
+   "class_ok": true,
+   "table_ok": true
+  },
+  {
+   "formula": "IF3",
+   "expected_ax": "AX3E2",
+   "expected_geo": "T-shaped",
+   "status": 200,
+   "ax": "AX3E2",
+   "geo": "T-shaped",
+   "egeo": "trigonal bipyramidal",
+   "source": "deterministic",
+   "ve": 28,
+   "electron_ok": true,
+   "fc_ok": true,
+   "resonance": 1,
+   "flags": {
+    "electron_deficient": false,
+    "expanded_octet": true,
+    "odd_electron": false
+   },
+   "s3d": "idealized_vsepr",
+   "evidence": "ideal_vsepr",
+   "angles": [
+    [
+     "90.0°",
+     2,
+     90.0,
+     null
+    ],
+    [
+     "180.0°",
+     1,
+     180.0,
+     null
+    ]
+   ],
+   "preferred": [
+    "~90°, 180°"
+   ],
+   "pref_type": [
+    "ideal_vsepr"
+   ],
+   "vsepr_pred": "~90°, 180°",
+   "max_angle_dev": 0.0,
+   "max_len_dev": 0.0,
+   "lone_pair_domains_3d": 2,
+   "correct": true,
+   "lobes_ok": true,
+   "class_ok": true,
+   "table_ok": true
+  },
+  {
+   "formula": "ICl3",
+   "expected_ax": "AX3E2",
+   "expected_geo": "T-shaped",
+   "status": 200,
+   "ax": "AX3E2",
+   "geo": "T-shaped",
+   "egeo": "trigonal bipyramidal",
+   "source": "deterministic",
+   "ve": 28,
+   "electron_ok": true,
+   "fc_ok": true,
+   "resonance": 1,
+   "flags": {
+    "electron_deficient": false,
+    "expanded_octet": true,
+    "odd_electron": false
+   },
+   "s3d": "idealized_vsepr",
+   "evidence": "ideal_vsepr",
+   "angles": [
+    [
+     "90.0°",
+     2,
+     90.0,
+     null
+    ],
+    [
+     "180.0°",
+     1,
+     180.0,
+     null
+    ]
+   ],
+   "preferred": [
+    "~90°, 180°"
+   ],
+   "pref_type": [
+    "ideal_vsepr"
+   ],
+   "vsepr_pred": "~90°, 180°",
+   "max_angle_dev": 0.0,
+   "max_len_dev": 0.0,
+   "lone_pair_domains_3d": 2,
+   "correct": true,
+   "lobes_ok": true,
+   "class_ok": true,
+   "table_ok": true
+  },
+  {
+   "formula": "XeF2",
+   "expected_ax": "AX2E3",
+   "expected_geo": "linear",
+   "status": 200,
+   "ax": "AX2E3",
+   "geo": "linear",
+   "egeo": "trigonal bipyramidal",
+   "source": "curated",
+   "ve": 22,
+   "electron_ok": true,
+   "fc_ok": true,
+   "resonance": 1,
+   "flags": {
+    "electron_deficient": false,
+    "expanded_octet": true,
+    "odd_electron": false
+   },
+   "s3d": "experimental_geometry",
+   "evidence": "experimental",
+   "angles": [
+    [
+     "180.00°",
+     1,
+     180.0,
+     180.0
+    ]
+   ],
+   "preferred": [
+    "180.00°"
+   ],
+   "pref_type": [
+    "experimental"
+   ],
+   "vsepr_pred": "180°",
+   "max_angle_dev": 0.0,
+   "max_len_dev": 2.220446049250313e-16,
+   "lone_pair_domains_3d": 3,
+   "correct": true,
+   "lobes_ok": true,
+   "class_ok": true,
+   "table_ok": true
+  },
+  {
+   "formula": "I3-",
+   "expected_ax": "AX2E3",
+   "expected_geo": "linear",
+   "status": 200,
+   "ax": "AX2E3",
+   "geo": "linear",
+   "egeo": "trigonal bipyramidal",
+   "source": "deterministic",
+   "ve": 22,
+   "electron_ok": true,
+   "fc_ok": true,
+   "resonance": 1,
+   "flags": {
+    "electron_deficient": false,
+    "expanded_octet": true,
+    "odd_electron": false
+   },
+   "s3d": "idealized_vsepr",
+   "evidence": "ideal_vsepr",
+   "angles": [
+    [
+     "180.0°",
+     1,
+     180.0,
+     null
+    ]
+   ],
+   "preferred": [
+    "180°"
+   ],
+   "pref_type": [
+    "ideal_vsepr"
+   ],
+   "vsepr_pred": "180°",
+   "max_angle_dev": 0.0,
+   "max_len_dev": 0.0,
+   "lone_pair_domains_3d": 3,
+   "correct": true,
+   "lobes_ok": true,
+   "class_ok": true,
+   "table_ok": true
+  },
+  {
+   "formula": "ICl2-",
+   "expected_ax": "AX2E3",
+   "expected_geo": "linear",
+   "status": 200,
+   "ax": "AX2E3",
+   "geo": "linear",
+   "egeo": "trigonal bipyramidal",
+   "source": "deterministic",
+   "ve": 22,
+   "electron_ok": true,
+   "fc_ok": true,
+   "resonance": 1,
+   "flags": {
+    "electron_deficient": false,
+    "expanded_octet": true,
+    "odd_electron": false
+   },
+   "s3d": "idealized_vsepr",
+   "evidence": "ideal_vsepr",
+   "angles": [
+    [
+     "180.0°",
+     1,
+     180.0,
+     null
+    ]
+   ],
+   "preferred": [
+    "180°"
+   ],
+   "pref_type": [
+    "ideal_vsepr"
+   ],
+   "vsepr_pred": "180°",
+   "max_angle_dev": 0.0,
+   "max_len_dev": 0.0,
+   "lone_pair_domains_3d": 3,
+   "correct": true,
+   "lobes_ok": true,
+   "class_ok": true,
+   "table_ok": true
+  },
+  {
+   "formula": "BrF2-",
+   "expected_ax": "AX2E3",
+   "expected_geo": "linear",
+   "status": 200,
+   "ax": "AX2E3",
+   "geo": "linear",
+   "egeo": "trigonal bipyramidal",
+   "source": "deterministic",
+   "ve": 22,
+   "electron_ok": true,
+   "fc_ok": true,
+   "resonance": 1,
+   "flags": {
+    "electron_deficient": false,
+    "expanded_octet": true,
+    "odd_electron": false
+   },
+   "s3d": "idealized_vsepr",
+   "evidence": "ideal_vsepr",
+   "angles": [
+    [
+     "180.0°",
+     1,
+     180.0,
+     null
+    ]
+   ],
+   "preferred": [
+    "180°"
+   ],
+   "pref_type": [
+    "ideal_vsepr"
+   ],
+   "vsepr_pred": "180°",
+   "max_angle_dev": 0.0,
+   "max_len_dev": 0.0,
+   "lone_pair_domains_3d": 3,
+   "correct": true,
+   "lobes_ok": true,
+   "class_ok": true,
+   "table_ok": true
+  },
+  {
+   "formula": "SF6",
+   "expected_ax": "AX6",
+   "expected_geo": "octahedral",
+   "status": 200,
+   "ax": "AX6",
+   "geo": "octahedral",
+   "egeo": "octahedral",
+   "source": "curated",
+   "ve": 48,
+   "electron_ok": true,
+   "fc_ok": true,
+   "resonance": 1,
+   "flags": {
+    "electron_deficient": false,
+    "expanded_octet": true,
+    "odd_electron": false
+   },
+   "s3d": "experimental_geometry",
+   "evidence": "experimental",
+   "angles": [
+    [
+     "90.00°",
+     12,
+     90.0,
+     90.0
+    ],
+    [
+     "180.00°",
+     3,
+     180.0,
+     180.0
+    ]
+   ],
+   "preferred": [
+    "90.00°",
+    "180.00°"
+   ],
+   "pref_type": [
+    "experimental",
+    "experimental"
+   ],
+   "vsepr_pred": "90°, 180°",
+   "max_angle_dev": 0.0,
+   "max_len_dev": 0.00029999999999996696,
+   "lone_pair_domains_3d": 0,
+   "correct": true,
+   "lobes_ok": true,
+   "class_ok": true,
+   "table_ok": true
+  },
+  {
+   "formula": "PF6-",
+   "expected_ax": "AX6",
+   "expected_geo": "octahedral",
+   "status": 200,
+   "ax": "AX6",
+   "geo": "octahedral",
+   "egeo": "octahedral",
+   "source": "deterministic",
+   "ve": 48,
+   "electron_ok": true,
+   "fc_ok": true,
+   "resonance": 1,
+   "flags": {
+    "electron_deficient": false,
+    "expanded_octet": true,
+    "odd_electron": false
+   },
+   "s3d": "idealized_vsepr",
+   "evidence": "ideal_vsepr",
+   "angles": [
+    [
+     "90.0°",
+     12,
+     90.0,
+     null
+    ],
+    [
+     "180.0°",
+     3,
+     180.0,
+     null
+    ]
+   ],
+   "preferred": [
+    "90°, 180°"
+   ],
+   "pref_type": [
+    "ideal_vsepr"
+   ],
+   "vsepr_pred": "90°, 180°",
+   "max_angle_dev": 0.0,
+   "max_len_dev": 0.0,
+   "lone_pair_domains_3d": 0,
+   "correct": true,
+   "lobes_ok": true,
+   "class_ok": true,
+   "table_ok": true
+  },
+  {
+   "formula": "SiF6^2-",
+   "expected_ax": "AX6",
+   "expected_geo": "octahedral",
+   "status": 200,
+   "ax": "AX6",
+   "geo": "octahedral",
+   "egeo": "octahedral",
+   "source": "deterministic",
+   "ve": 48,
+   "electron_ok": true,
+   "fc_ok": true,
+   "resonance": 1,
+   "flags": {
+    "electron_deficient": false,
+    "expanded_octet": true,
+    "odd_electron": false
+   },
+   "s3d": "idealized_vsepr",
+   "evidence": "ideal_vsepr",
+   "angles": [
+    [
+     "90.0°",
+     12,
+     90.0,
+     null
+    ],
+    [
+     "180.0°",
+     3,
+     180.0,
+     null
+    ]
+   ],
+   "preferred": [
+    "90°, 180°"
+   ],
+   "pref_type": [
+    "ideal_vsepr"
+   ],
+   "vsepr_pred": "90°, 180°",
+   "max_angle_dev": 0.0,
+   "max_len_dev": 0.0,
+   "lone_pair_domains_3d": 0,
+   "correct": true,
+   "lobes_ok": true,
+   "class_ok": true,
+   "table_ok": true
+  },
+  {
+   "formula": "AlF6^3-",
+   "expected_ax": "AX6",
+   "expected_geo": "octahedral",
+   "status": 200,
+   "ax": "AX6",
+   "geo": "octahedral",
+   "egeo": "octahedral",
+   "source": "deterministic",
+   "ve": 48,
+   "electron_ok": true,
+   "fc_ok": true,
+   "resonance": 1,
+   "flags": {
+    "electron_deficient": false,
+    "expanded_octet": true,
+    "odd_electron": false
+   },
+   "s3d": "idealized_vsepr",
+   "evidence": "ideal_vsepr",
+   "angles": [
+    [
+     "90.0°",
+     12,
+     90.0,
+     null
+    ],
+    [
+     "180.0°",
+     3,
+     180.0,
+     null
+    ]
+   ],
+   "preferred": [
+    "90°, 180°"
+   ],
+   "pref_type": [
+    "ideal_vsepr"
+   ],
+   "vsepr_pred": "90°, 180°",
+   "max_angle_dev": 0.0,
+   "max_len_dev": 0.0,
+   "lone_pair_domains_3d": 0,
+   "correct": true,
+   "lobes_ok": true,
+   "class_ok": true,
+   "table_ok": true
+  },
+  {
+   "formula": "BrF5",
+   "expected_ax": "AX5E",
+   "expected_geo": "square pyramidal",
+   "status": 200,
+   "ax": "AX5E",
+   "geo": "square pyramidal",
+   "egeo": "octahedral",
+   "source": "curated",
+   "ve": 42,
+   "electron_ok": true,
+   "fc_ok": true,
+   "resonance": 1,
+   "flags": {
+    "electron_deficient": false,
+    "expanded_octet": true,
+    "odd_electron": false
+   },
+   "s3d": "experimental_geometry",
+   "evidence": "experimental",
+   "angles": [
+    [
+     "84.80°",
+     4,
+     84.8,
+     84.8
+    ],
+    [
+     "89.53°",
+     4,
+     89.529,
+     89.53
+    ],
+    [
+     "169.60°",
+     2,
+     169.6,
+     169.6
+    ]
+   ],
+   "preferred": [
+    "84.80°",
+    "89.53°",
+    "169.60°"
+   ],
+   "pref_type": [
+    "experimental",
+    "experimental",
+    "experimental"
+   ],
+   "vsepr_pred": "~90°, 180°",
+   "max_angle_dev": 0.0006410224359569838,
+   "max_len_dev": 4.218847493575595e-15,
+   "lone_pair_domains_3d": 1,
+   "correct": true,
+   "lobes_ok": true,
+   "class_ok": true,
+   "table_ok": true
+  },
+  {
+   "formula": "IF5",
+   "expected_ax": "AX5E",
+   "expected_geo": "square pyramidal",
+   "status": 200,
+   "ax": "AX5E",
+   "geo": "square pyramidal",
+   "egeo": "octahedral",
+   "source": "deterministic",
+   "ve": 42,
+   "electron_ok": true,
+   "fc_ok": true,
+   "resonance": 1,
+   "flags": {
+    "electron_deficient": false,
+    "expanded_octet": true,
+    "odd_electron": false
+   },
+   "s3d": "idealized_vsepr",
+   "evidence": "ideal_vsepr",
+   "angles": [
+    [
+     "90.0°",
+     8,
+     90.0,
+     null
+    ],
+    [
+     "180.0°",
+     2,
+     180.0,
+     null
+    ]
+   ],
+   "preferred": [
+    "~90°, 180°"
+   ],
+   "pref_type": [
+    "ideal_vsepr"
+   ],
+   "vsepr_pred": "~90°, 180°",
+   "max_angle_dev": 0.0,
+   "max_len_dev": 0.0,
+   "lone_pair_domains_3d": 1,
+   "correct": true,
+   "lobes_ok": true,
+   "class_ok": true,
+   "table_ok": true
+  },
+  {
+   "formula": "ClF5",
+   "expected_ax": "AX5E",
+   "expected_geo": "square pyramidal",
+   "status": 200,
+   "ax": "AX5E",
+   "geo": "square pyramidal",
+   "egeo": "octahedral",
+   "source": "deterministic",
+   "ve": 42,
+   "electron_ok": true,
+   "fc_ok": true,
+   "resonance": 1,
+   "flags": {
+    "electron_deficient": false,
+    "expanded_octet": true,
+    "odd_electron": false
+   },
+   "s3d": "idealized_vsepr",
+   "evidence": "ideal_vsepr",
+   "angles": [
+    [
+     "90.0°",
+     8,
+     90.0,
+     null
+    ],
+    [
+     "180.0°",
+     2,
+     180.0,
+     null
+    ]
+   ],
+   "preferred": [
+    "~90°, 180°"
+   ],
+   "pref_type": [
+    "ideal_vsepr"
+   ],
+   "vsepr_pred": "~90°, 180°",
+   "max_angle_dev": 0.0,
+   "max_len_dev": 0.0,
+   "lone_pair_domains_3d": 1,
+   "correct": true,
+   "lobes_ok": true,
+   "class_ok": true,
+   "table_ok": true
+  },
+  {
+   "formula": "XeOF4",
+   "expected_ax": "AX5E",
+   "expected_geo": "square pyramidal",
+   "status": 200,
+   "ax": "AX5E",
+   "geo": "square pyramidal",
+   "egeo": "octahedral",
+   "source": "deterministic",
+   "ve": 42,
+   "electron_ok": true,
+   "fc_ok": true,
+   "resonance": 1,
+   "flags": {
+    "electron_deficient": false,
+    "expanded_octet": true,
+    "odd_electron": false
+   },
+   "s3d": "idealized_vsepr",
+   "evidence": "ideal_vsepr",
+   "angles": [
+    [
+     "90.0°",
+     8,
+     90.0,
+     null
+    ],
+    [
+     "180.0°",
+     2,
+     180.0,
+     null
+    ]
+   ],
+   "preferred": [
+    "~90°, 180°"
+   ],
+   "pref_type": [
+    "ideal_vsepr"
+   ],
+   "vsepr_pred": "~90°, 180°",
+   "max_angle_dev": 0.0,
+   "max_len_dev": 0.0,
+   "lone_pair_domains_3d": 1,
+   "correct": true,
+   "lobes_ok": true,
+   "class_ok": true,
+   "table_ok": true
+  },
+  {
+   "formula": "XeF4",
+   "expected_ax": "AX4E2",
+   "expected_geo": "square planar",
+   "status": 200,
+   "ax": "AX4E2",
+   "geo": "square planar",
+   "egeo": "octahedral",
+   "source": "curated",
+   "ve": 36,
+   "electron_ok": true,
+   "fc_ok": true,
+   "resonance": 1,
+   "flags": {
+    "electron_deficient": false,
+    "expanded_octet": true,
+    "odd_electron": false
+   },
+   "s3d": "experimental_geometry",
+   "evidence": "experimental",
+   "angles": [
+    [
+     "90.00°",
+     4,
+     90.0,
+     90.0
+    ],
+    [
+     "180.00°",
+     2,
+     180.0,
+     180.0
+    ]
+   ],
+   "preferred": [
+    "90.00°",
+    "180.00°"
+   ],
+   "pref_type": [
+    "experimental",
+    "experimental"
+   ],
+   "vsepr_pred": "90°, 180°",
+   "max_angle_dev": 8.325309295287298e-07,
+   "max_len_dev": 2.7322538675988994e-08,
+   "lone_pair_domains_3d": 2,
+   "correct": true,
+   "lobes_ok": true,
+   "class_ok": true,
+   "table_ok": true
+  },
+  {
+   "formula": "ICl4-",
+   "expected_ax": "AX4E2",
+   "expected_geo": "square planar",
+   "status": 200,
+   "ax": "AX4E2",
+   "geo": "square planar",
+   "egeo": "octahedral",
+   "source": "deterministic",
+   "ve": 36,
+   "electron_ok": true,
+   "fc_ok": true,
+   "resonance": 1,
+   "flags": {
+    "electron_deficient": false,
+    "expanded_octet": true,
+    "odd_electron": false
+   },
+   "s3d": "idealized_vsepr",
+   "evidence": "ideal_vsepr",
+   "angles": [
+    [
+     "90.0°",
+     4,
+     90.0,
+     null
+    ],
+    [
+     "180.0°",
+     2,
+     180.0,
+     null
+    ]
+   ],
+   "preferred": [
+    "90°, 180°"
+   ],
+   "pref_type": [
+    "ideal_vsepr"
+   ],
+   "vsepr_pred": "90°, 180°",
+   "max_angle_dev": 0.0,
+   "max_len_dev": 0.0,
+   "lone_pair_domains_3d": 2,
+   "correct": true,
+   "lobes_ok": true,
+   "class_ok": true,
+   "table_ok": true
+  },
+  {
+   "formula": "BrF4-",
+   "expected_ax": "AX4E2",
+   "expected_geo": "square planar",
+   "status": 200,
+   "ax": "AX4E2",
+   "geo": "square planar",
+   "egeo": "octahedral",
+   "source": "deterministic",
+   "ve": 36,
+   "electron_ok": true,
+   "fc_ok": true,
+   "resonance": 1,
+   "flags": {
+    "electron_deficient": false,
+    "expanded_octet": true,
+    "odd_electron": false
+   },
+   "s3d": "idealized_vsepr",
+   "evidence": "ideal_vsepr",
+   "angles": [
+    [
+     "90.0°",
+     4,
+     90.0,
+     null
+    ],
+    [
+     "180.0°",
+     2,
+     180.0,
+     null
+    ]
+   ],
+   "preferred": [
+    "90°, 180°"
+   ],
+   "pref_type": [
+    "ideal_vsepr"
+   ],
+   "vsepr_pred": "90°, 180°",
+   "max_angle_dev": 0.0,
+   "max_len_dev": 0.0,
+   "lone_pair_domains_3d": 2,
+   "correct": true,
+   "lobes_ok": true,
+   "class_ok": true,
+   "table_ok": true
+  }
+ ],
+ "refuse": [
+  {
+   "formula": "NO2",
+   "reason": "odd-electron",
+   "expected_code": "UNSUPPORTED_MOLECULE",
+   "status": 422,
+   "refused": true,
+   "code": "UNSUPPORTED_MOLECULE"
+  },
+  {
+   "formula": "ClO2",
+   "reason": "odd-electron",
+   "expected_code": "UNSUPPORTED_MOLECULE",
+   "status": 422,
+   "refused": true,
+   "code": "UNSUPPORTED_MOLECULE"
+  },
+  {
+   "formula": "NO",
+   "reason": "diatomic",
+   "expected_code": "UNSUPPORTED_MOLECULE",
+   "status": 422,
+   "refused": true,
+   "code": "UNSUPPORTED_MOLECULE"
+  },
+  {
+   "formula": "HCl",
+   "reason": "diatomic",
+   "expected_code": "UNSUPPORTED_MOLECULE",
+   "status": 422,
+   "refused": true,
+   "code": "UNSUPPORTED_MOLECULE"
+  },
+  {
+   "formula": "H2SO4",
+   "reason": "oxoacid connectivity",
+   "expected_code": "UNSUPPORTED_MOLECULE",
+   "status": 422,
+   "refused": true,
+   "code": "UNSUPPORTED_MOLECULE"
+  },
+  {
+   "formula": "HNO3",
+   "reason": "oxoacid connectivity",
+   "expected_code": "UNSUPPORTED_MOLECULE",
+   "status": 422,
+   "refused": true,
+   "code": "UNSUPPORTED_MOLECULE"
+  },
+  {
+   "formula": "CH3OH",
+   "reason": "multi-centre organic",
+   "expected_code": "UNSUPPORTED_MOLECULE",
+   "status": 422,
+   "refused": true,
+   "code": "UNSUPPORTED_MOLECULE"
+  },
+  {
+   "formula": "C2H6",
+   "reason": "multi-centre organic",
+   "expected_code": "UNSUPPORTED_MOLECULE",
+   "status": 422,
+   "refused": true,
+   "code": "UNSUPPORTED_MOLECULE"
+  },
+  {
+   "formula": "H2O2",
+   "reason": "multi-centre",
+   "expected_code": "UNSUPPORTED_MOLECULE",
+   "status": 422,
+   "refused": true,
+   "code": "UNSUPPORTED_MOLECULE"
+  },
+  {
+   "formula": "N2O",
+   "reason": "non-unique connectivity",
+   "expected_code": "UNSUPPORTED_MOLECULE",
+   "status": 422,
+   "refused": true,
+   "code": "UNSUPPORTED_MOLECULE"
+  },
+  {
+   "formula": "CH2O",
+   "reason": "non-unique connectivity",
+   "expected_code": "UNSUPPORTED_MOLECULE",
+   "status": 422,
+   "refused": true,
+   "code": "UNSUPPORTED_MOLECULE"
+  },
+  {
+   "formula": "XeF6",
+   "reason": "steric number 7",
+   "expected_code": "UNSUPPORTED_MOLECULE",
+   "status": 422,
+   "refused": true,
+   "code": "UNSUPPORTED_MOLECULE"
+  },
+  {
+   "formula": "IF7",
+   "reason": "steric number 7",
+   "expected_code": "UNSUPPORTED_MOLECULE",
+   "status": 422,
+   "refused": true,
+   "code": "UNSUPPORTED_MOLECULE"
+  },
+  {
+   "formula": "S8",
+   "reason": "cluster",
+   "expected_code": "UNSUPPORTED_MOLECULE",
+   "status": 422,
+   "refused": true,
+   "code": "UNSUPPORTED_MOLECULE"
+  },
+  {
+   "formula": "Fe(CO)5",
+   "reason": "parentheses",
+   "expected_code": "UNSUPPORTED_FORMULA_SYNTAX",
+   "status": 422,
+   "refused": true,
+   "code": "UNSUPPORTED_FORMULA_SYNTAX"
+  },
+  {
+   "formula": "CuSO4.5H2O",
+   "reason": "hydrate",
+   "expected_code": "UNSUPPORTED_FORMULA_SYNTAX",
+   "status": 422,
+   "refused": true,
+   "code": "UNSUPPORTED_FORMULA_SYNTAX"
+  },
+  {
+   "formula": "2H2O",
+   "reason": "coefficient",
+   "expected_code": "UNSUPPORTED_FORMULA_SYNTAX",
+   "status": 422,
+   "refused": true,
+   "code": "UNSUPPORTED_FORMULA_SYNTAX"
+  },
+  {
+   "formula": "FeCl3",
+   "reason": "unsupported element",
+   "expected_code": "UNSUPPORTED_ELEMENT",
+   "status": 422,
+   "refused": true,
+   "code": "UNSUPPORTED_ELEMENT"
+  },
+  {
+   "formula": "D2O",
+   "reason": "isotope",
+   "expected_code": "UNSUPPORTED_ELEMENT",
+   "status": 422,
+   "refused": true,
+   "code": "UNSUPPORTED_ELEMENT"
+  },
+  {
+   "formula": "Ca(OH)2",
+   "reason": "parentheses",
+   "expected_code": "UNSUPPORTED_FORMULA_SYNTAX",
+   "status": 422,
+   "refused": true,
+   "code": "UNSUPPORTED_FORMULA_SYNTAX"
+  }
+ ],
+ "curated_agreement": [
+  {
+   "formula": "CO2",
+   "ok": true,
+   "diff": {}
+  },
+  {
+   "formula": "BF3",
+   "ok": true,
+   "diff": {}
+  },
+  {
+   "formula": "SO2",
+   "ok": false,
+   "diff": {
+    "resonance_forms": [
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "formula": "H2O",
+   "ok": true,
+   "diff": {}
+  },
+  {
+   "formula": "NH3",
+   "ok": true,
+   "diff": {}
+  },
+  {
+   "formula": "CH4",
+   "ok": true,
+   "diff": {}
+  },
+  {
+   "formula": "NH4+",
+   "ok": true,
+   "diff": {}
+  },
+  {
+   "formula": "PCl5",
+   "ok": true,
+   "diff": {}
+  },
+  {
+   "formula": "SF4",
+   "ok": true,
+   "diff": {}
+  },
+  {
+   "formula": "ClF3",
+   "ok": true,
+   "diff": {}
+  },
+  {
+   "formula": "XeF2",
+   "ok": true,
+   "diff": {}
+  },
+  {
+   "formula": "SF6",
+   "ok": true,
+   "diff": {}
+  },
+  {
+   "formula": "BrF5",
+   "ok": true,
+   "diff": {}
+  },
+  {
+   "formula": "XeF4",
+   "ok": true,
+   "diff": {}
+  },
+  {
+   "formula": "NO3-",
+   "ok": true,
+   "diff": {}
+  },
+  {
+   "formula": "CO3^2-",
+   "ok": true,
+   "diff": {}
+  },
+  {
+   "formula": "NF3",
+   "ok": true,
+   "diff": {}
+  },
+  {
+   "formula": "O3",
+   "ok": true,
+   "diff": {}
+  },
+  {
+   "formula": "H3O+",
+   "ok": true,
+   "diff": {}
+  }
+ ],
+ "latency_ms": {
+  "median": 4.163374997006031,
+  "p95": 7.666438999876846,
+  "max": 54.47167399688624,
+  "n": 76
+ }
+}

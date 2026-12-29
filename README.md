@@ -1,5 +1,7 @@
 # VSEPR-AI
 
+[Study data, evaluation scripts and reproduction instructions](eval/README.md)
+
 VSEPR-AI is being built as a chemistry teaching application. Rule-based
 chemistry is the source of truth; AI will only be added later as an explanation
 layer over verified results.

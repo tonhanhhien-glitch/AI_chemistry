@@ -1,0 +1,114 @@
+{
+ "false_positive": [
+  4,
+  152
+ ],
+ "fp_cases": [
+  [
+   "O3",
+   "en",
+   [
+    "missing_or_contradictory_charge"
+   ]
+  ],
+  [
+   "O3",
+   "vi",
+   [
+    "missing_or_contradictory_charge"
+   ]
+  ],
+  [
+   "NF3",
+   "vi",
+   [
+    "contradictory_angle"
+   ]
+  ],
+  [
+   "H3O+",
+   "vi",
+   [
+    "contradictory_angle"
+   ]
+  ]
+ ],
+ "detection": {
+  "valence_count|en": [
+   76,
+   76
+  ],
+  "formal_charge_sum|en": [
+   76,
+   76
+  ],
+  "bonding_domains|en": [
+   76,
+   76
+  ],
+  "lone_pair_domains|en": [
+   76,
+   76
+  ],
+  "axe_notation|en": [
+   76,
+   76
+  ],
+  "geometry_name_en|en": [
+   76,
+   76
+  ],
+  "angle_degree_symbol|en": [
+   76,
+   76
+  ],
+  "angle_spelled_unit|en": [
+   1,
+   76
+  ],
+  "missing_formula|en": [
+   76,
+   76
+  ],
+  "valence_count|vi": [
+   76,
+   76
+  ],
+  "formal_charge_sum|vi": [
+   76,
+   76
+  ],
+  "bonding_domains|vi": [
+   76,
+   76
+  ],
+  "lone_pair_domains|vi": [
+   76,
+   76
+  ],
+  "axe_notation|vi": [
+   76,
+   76
+  ],
+  "geometry_name_en|vi": [
+   76,
+   76
+  ],
+  "geometry_name_vi_only|vi": [
+   3,
+   76
+  ],
+  "angle_degree_symbol|vi": [
+   76,
+   76
+  ],
+  "angle_spelled_unit|vi": [
+   3,
+   76
+  ],
+  "missing_formula|vi": [
+   76,
+   76
+  ]
+ }
+}
